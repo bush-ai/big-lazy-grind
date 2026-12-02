@@ -289,7 +289,7 @@ function CourseApp({ course, entry, onComplete, onMenu, onNext, hasNext, campaig
   </div>
 
   return <main className={'shell screen-' + screen}>
-    <header className="mast"><Branding /><span className="course-label">{course.name}</span>{screen === 'game' && <button className="quiet pause-button" aria-label="Pause game" disabled={publishing} onClick={() => setPaused(true)}>Ⅱ <span>Pause</span></button>}</header>
+    <header className="mast"><Branding /><span className="course-label">{course.name}</span>{screen === 'game' && <div className="game-actions"><button className="quiet home-button" aria-label="Return to Level Select" title="Return to Level Select" onClick={onMenu}>Home</button><button className="quiet pause-button" aria-label="Pause game" disabled={publishing} onClick={() => setPaused(true)}>Pause</button></div>}</header>
     {screen === 'menu' && <>
       <section className="hero-panel">
         <FactoryArt />

@@ -1,5 +1,5 @@
 export type TutorialKey = 'A' | 'D' | 'LEFT' | 'RIGHT' | 'SPACE' | 'W' | 'UP' | 'S' | 'DOWN'
-export type TutorialLesson = { number: number; title: string; instruction: string; controls: TutorialKey[]; panel: Point; hint?: string }
+export type TutorialLesson = { number: number; title: string; instruction: string; controls: TutorialKey[]; panel: Point; panelWidth?: number; panelDepth?: number; hint?: string }
 type Completion = { title: string; subtitle: string }
 export type Point = { x: number; y: number }
 export type Motion = { dx: number; dy: number; period: number; phase?: number; endpointPause?: number; curve?: 'cosine' | 'linear' }
@@ -66,6 +66,8 @@ export function loadCourse(value: unknown): Course {
     function makeLesson(lesson: TutorialLesson, anchor: Point, id: string): TutorialLesson {
       if (!Number.isInteger(lesson.number) || lesson.number < 1 || lessonNumbers.has(lesson.number)
         || !label(lesson.title) || !label(lesson.instruction) || lesson.hint !== undefined && !label(lesson.hint)
+        || lesson.panelWidth !== undefined && (!Number.isFinite(lesson.panelWidth) || lesson.panelWidth < 220 || lesson.panelWidth > 600)
+        || lesson.panelDepth !== undefined && (!Number.isFinite(lesson.panelDepth) || lesson.panelDepth < 0 || lesson.panelDepth > 20)
         || !Array.isArray(lesson.controls) || !lesson.controls.every(key => tutorialKeys.has(key))) {
         fail(id + '.tutorial', 'expected a unique lesson number, title, text, and valid controls')
       }

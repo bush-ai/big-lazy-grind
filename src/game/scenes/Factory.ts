@@ -293,9 +293,12 @@ export class Factory extends Phaser.Scene {
   private makeLessonPanel(lesson: TutorialLesson) {
     const { x, y } = lesson.panel
     const fontFamily = typefaces.body
-    const number = this.add.text(14, 10, String(lesson.number).padStart(2, '0'), { fontFamily: typefaces.display, fontSize: '29px', color: '#70f6e4' })
-    const title = this.add.text(70, 17, lesson.title, { fontFamily: typefaces.display, fontSize: '20px', color: '#eef5fc', shadow: { offsetX: 2, offsetY: 2, color: '#f55499', blur: 0, fill: true } })
-    const body = this.add.text(16, 59, lesson.instruction, { fontFamily, fontSize: '21px', color: '#edf5ff', wordWrap: { width: 420 } })
+    const panelWidth = lesson.panelWidth ?? 451
+    const compact = panelWidth < 320
+    const textWidth = panelWidth - 32
+    const number = this.add.text(14, 10, String(lesson.number).padStart(2, '0'), { fontFamily: typefaces.display, fontSize: compact ? '25px' : '29px', color: '#70f6e4' })
+    const title = this.add.text(compact ? 58 : 70, 17, lesson.title, { fontFamily: typefaces.display, fontSize: compact ? '15px' : '20px', color: '#eef5fc', shadow: { offsetX: 2, offsetY: 2, color: '#f55499', blur: 0, fill: true } })
+    const body = this.add.text(16, 59, lesson.instruction, { fontFamily, fontSize: compact ? '17px' : '21px', color: '#edf5ff', wordWrap: { width: textWidth } })
     let line = 64 + body.height
     const details: Phaser.GameObjects.Text[] = []
     if (lesson.controls.length) {
@@ -308,18 +311,18 @@ export class Factory extends Phaser.Scene {
       line += 29
     }
     if (lesson.hint) {
-      const hint = this.add.text(16, line, lesson.hint, { fontFamily, fontSize: '16px', color: '#bfcde2', wordWrap: { width: 420 } })
+      const hint = this.add.text(16, line, lesson.hint, { fontFamily, fontSize: compact ? '14px' : '16px', color: '#bfcde2', wordWrap: { width: textWidth } })
       details.push(hint)
       line += hint.height + 3
     }
-    const plate = this.add.graphics().fillStyle(0x080f20, 0.97).fillRoundedRect(0, 0, 451, line + 11, 6)
-    plate.fillStyle(0x263c57, 0.85).fillRoundedRect(3, 3, 445, 47, 5)
-    plate.fillStyle(0x19273e, 0.95).fillRect(4, 42, 443, 7)
-    plate.lineStyle(1, 0x528293).strokeRoundedRect(0, 0, 451, line + 11, 6)
-    plate.fillStyle(pink).fillRect(0, 13, 3, 28).fillRect(407, 0, 32, 2)
-    plate.fillStyle(cyan).fillRect(16, 50, 419, 1)
-    const indicator = this.add.image(423, 24, art.pickup.clip).setScale(0.48).setAlpha(0.8)
-    return this.add.container(x, y, [plate, number, title, body, indicator, ...details]).setDepth(2).setVisible(false)
+    const plate = this.add.graphics().fillStyle(0x080f20, 0.97).fillRoundedRect(0, 0, panelWidth, line + 11, 6)
+    plate.fillStyle(0x263c57, 0.85).fillRoundedRect(3, 3, panelWidth - 6, 47, 5)
+    plate.fillStyle(0x19273e, 0.95).fillRect(4, 42, panelWidth - 8, 7)
+    plate.lineStyle(1, 0x528293).strokeRoundedRect(0, 0, panelWidth, line + 11, 6)
+    plate.fillStyle(pink).fillRect(0, 13, 3, 28).fillRect(panelWidth - 44, 0, 32, 2)
+    plate.fillStyle(cyan).fillRect(16, 50, panelWidth - 32, 1)
+    const indicator = this.add.image(panelWidth - 28, 24, art.pickup.clip).setScale(0.48).setAlpha(0.8)
+    return this.add.container(x, y, [plate, number, title, body, indicator, ...details]).setDepth(lesson.panelDepth ?? 2).setVisible(false)
   }
 
   private stats(): Run {

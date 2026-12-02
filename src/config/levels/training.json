@@ -659,10 +659,12 @@
           "D"
         ],
         "panel": {
-          "x": -42,
-          "y": -220
+          "x": -70,
+          "y": -416
         },
-        "hint": "Jump just before or after you touch the wall. Change direction as you travel."
+        "hint": "Jump just before or after you touch the wall. Change direction as you travel.",
+        "panelWidth": 245,
+        "panelDepth": 6
       },
       "solids": [
         {

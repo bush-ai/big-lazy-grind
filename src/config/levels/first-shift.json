@@ -1,0 +1,861 @@
+{
+  "id": "level-1",
+  "name": "The First Shift",
+  "version": 7,
+  "height": 810,
+  "start": {
+    "x": 55,
+    "y": 456
+  },
+  "finish": {
+    "x": 938,
+    "y": 456
+  },
+  "completion": {
+    "title": "FIRST SHIFT COMPLETE",
+    "subtitle": "Another day, another grind."
+  },
+  "background": [
+    {
+      "spacing": 300,
+      "parallax": 0.16,
+      "color": "#14243a"
+    },
+    {
+      "spacing": 192,
+      "parallax": 0.38,
+      "color": "#1c3045"
+    },
+    {
+      "spacing": 128,
+      "parallax": 0.65,
+      "color": "#253748"
+    }
+  ],
+  "sections": [
+    {
+      "id": "factory-entrance",
+      "name": "Factory Entrance",
+      "width": 780,
+      "sign": "",
+      "difficulty": 2,
+      "skills": [
+        "flowing jumps",
+        "variable jump height"
+      ],
+      "notes": "Build momentum over the raised intake deck and descend onto a narrow catch. The carrier's travel phase forces a timed transfer; use the narrower moving deck to set up the next landing.",
+      "spawn": {
+        "x": 55,
+        "y": 456
+      },
+      "solids": [
+        {
+          "x": 0,
+          "y": 456,
+          "w": 160,
+          "h": 20,
+          "kind": "solid",
+          "id": "factory-entrance-route-1"
+        },
+        {
+          "x": 245,
+          "y": 414,
+          "w": 94,
+          "h": 20,
+          "kind": "solid",
+          "id": "factory-entrance-route-2"
+        },
+        {
+          "x": 430,
+          "y": 452,
+          "w": 80,
+          "h": 20,
+          "kind": "moving",
+          "id": "factory-entrance-route-3",
+          "visualVariant": "moving",
+          "motion": {
+            "dx": 72,
+            "dy": -26,
+            "period": 2200,
+            "phase": 0.2,
+            "endpointPause": 160,
+            "curve": "linear"
+          }
+        },
+        {
+          "x": 622,
+          "y": 399,
+          "w": 79,
+          "h": 20,
+          "kind": "solid",
+          "id": "factory-entrance-route-4"
+        },
+        {
+          "x": 760,
+          "y": 456,
+          "w": 20,
+          "h": 20,
+          "kind": "solid",
+          "id": "factory-entrance-route-5"
+        }
+      ],
+      "hazards": [
+        {
+          "id": "factory-entrance-pit",
+          "x": 160,
+          "y": 560,
+          "w": 620,
+          "h": 20,
+          "kind": "spike"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "factory-entrance-clip-1",
+          "x": 297,
+          "y": 382,
+          "kind": "clip"
+        },
+        {
+          "id": "factory-entrance-clip-2",
+          "x": 482,
+          "y": 420,
+          "kind": "clip"
+        },
+        {
+          "id": "factory-entrance-clip-3",
+          "x": 666,
+          "y": 367,
+          "kind": "clip"
+        }
+      ],
+      "decorations": [
+        {
+          "id": "factory-entrance-props",
+          "kind": "camera",
+          "x": 195,
+          "y": 423,
+          "alpha": 0.45
+        }
+      ]
+    },
+    {
+      "id": "content-warehouse",
+      "name": "Content Warehouse",
+      "width": 900,
+      "sign": "",
+      "difficulty": 3,
+      "skills": [
+        "route choice",
+        "double jump",
+        "precision landing"
+      ],
+      "notes": "Climb the crate shelves, reverse toward the upper shelf, then descend to the checkpoint. The carrier's travel phase forces a timed transfer; use the narrower moving deck to set up the next landing.",
+      "spawn": {
+        "x": 55,
+        "y": 456
+      },
+      "solids": [
+        {
+          "x": 0,
+          "y": 456,
+          "w": 150,
+          "h": 20,
+          "kind": "solid",
+          "id": "content-warehouse-route-1"
+        },
+        {
+          "x": 220,
+          "y": 424,
+          "w": 86,
+          "h": 20,
+          "kind": "solid",
+          "id": "content-warehouse-route-2"
+        },
+        {
+          "x": 165,
+          "y": 325,
+          "w": 86,
+          "h": 20,
+          "kind": "solid",
+          "id": "content-warehouse-route-3"
+        },
+        {
+          "x": 370,
+          "y": 350,
+          "w": 75,
+          "h": 20,
+          "kind": "moving",
+          "id": "content-warehouse-route-4",
+          "visualVariant": "moving",
+          "motion": {
+            "dx": 78,
+            "dy": 32,
+            "period": 2350,
+            "phase": 0.42,
+            "endpointPause": 180
+          }
+        },
+        {
+          "x": 548,
+          "y": 415,
+          "w": 83,
+          "h": 20,
+          "kind": "solid",
+          "id": "content-warehouse-route-5"
+        },
+        {
+          "x": 720,
+          "y": 456,
+          "w": 180,
+          "h": 20,
+          "kind": "solid",
+          "id": "content-warehouse-route-6"
+        }
+      ],
+      "hazards": [
+        {
+          "id": "content-warehouse-pit",
+          "x": 150,
+          "y": 560,
+          "w": 750,
+          "h": 20,
+          "kind": "spike"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "content-warehouse-clip-1",
+          "x": 267,
+          "y": 392,
+          "kind": "clip"
+        },
+        {
+          "id": "content-warehouse-clip-2",
+          "x": 212,
+          "y": 293,
+          "kind": "clip"
+        },
+        {
+          "id": "content-warehouse-clip-3",
+          "x": 420,
+          "y": 318,
+          "kind": "clip"
+        },
+        {
+          "id": "content-warehouse-clip-4",
+          "x": 594,
+          "y": 383,
+          "kind": "clip"
+        }
+      ],
+      "decorations": [
+        {
+          "id": "content-warehouse-props",
+          "kind": "crates",
+          "x": 225,
+          "y": 423,
+          "alpha": 0.45
+        }
+      ],
+      "checkpoints": [
+        {
+          "id": "first-shift-cp-01",
+          "name": "Content Warehouse Autosave",
+          "x": 55,
+          "y": 456,
+          "respawn": {
+            "x": 55,
+            "y": 456
+          },
+          "activation": {
+            "x": 29,
+            "y": 35
+          }
+        }
+      ]
+    },
+    {
+      "id": "processing-shaft",
+      "name": "The Processing Shaft",
+      "width": 860,
+      "sign": "",
+      "difficulty": 4,
+      "skills": [
+        "wall jumping",
+        "vertical routing",
+        "controlled descent"
+      ],
+      "notes": "Kick off the shaft wall onto the high exit, then steer down through the service ledges. The carrier's travel phase forces a timed transfer; use the narrower moving deck to set up the next landing.",
+      "spawn": {
+        "x": 55,
+        "y": 456
+      },
+      "solids": [
+        {
+          "x": 0,
+          "y": 456,
+          "w": 150,
+          "h": 20,
+          "kind": "solid",
+          "id": "processing-shaft-route-1"
+        },
+        {
+          "x": 222,
+          "y": 445,
+          "w": 76,
+          "h": 20,
+          "kind": "solid",
+          "id": "processing-shaft-route-2"
+        },
+        {
+          "x": 350,
+          "y": 245,
+          "w": 30,
+          "h": 260,
+          "kind": "wall",
+          "id": "processing-shaft-route-3"
+        },
+        {
+          "x": 380,
+          "y": 246,
+          "w": 86,
+          "h": 20,
+          "kind": "solid",
+          "id": "processing-shaft-route-4"
+        },
+        {
+          "x": 550,
+          "y": 310,
+          "w": 70,
+          "h": 20,
+          "kind": "moving",
+          "id": "processing-shaft-route-5",
+          "visualVariant": "moving",
+          "motion": {
+            "dx": 68,
+            "dy": 40,
+            "period": 2450,
+            "phase": 0.16,
+            "endpointPause": 160,
+            "curve": "linear"
+          }
+        },
+        {
+          "x": 700,
+          "y": 385,
+          "w": 76,
+          "h": 20,
+          "kind": "solid",
+          "id": "processing-shaft-route-6"
+        },
+        {
+          "x": 830,
+          "y": 456,
+          "w": 30,
+          "h": 20,
+          "kind": "solid",
+          "id": "processing-shaft-route-7"
+        }
+      ],
+      "hazards": [
+        {
+          "id": "processing-shaft-pit",
+          "x": 150,
+          "y": 560,
+          "w": 710,
+          "h": 20,
+          "kind": "spike"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "processing-shaft-clip-1",
+          "x": 264,
+          "y": 413,
+          "kind": "clip"
+        },
+        {
+          "id": "processing-shaft-clip-2",
+          "x": 428,
+          "y": 214,
+          "kind": "clip"
+        },
+        {
+          "id": "processing-shaft-clip-3",
+          "x": 596,
+          "y": 278,
+          "kind": "clip"
+        },
+        {
+          "id": "processing-shaft-clip-4",
+          "x": 742,
+          "y": 353,
+          "kind": "clip"
+        }
+      ],
+      "decorations": [
+        {
+          "id": "processing-shaft-props",
+          "kind": "racks",
+          "x": 215,
+          "y": 423,
+          "alpha": 0.45
+        }
+      ],
+      "checkpoints": [
+        {
+          "id": "first-shift-cp-02",
+          "name": "The Processing Shaft Autosave",
+          "x": 55,
+          "y": 456,
+          "respawn": {
+            "x": 55,
+            "y": 456
+          },
+          "activation": {
+            "x": 29,
+            "y": 35
+          }
+        }
+      ]
+    },
+    {
+      "id": "assembly-line",
+      "name": "The Assembly Line",
+      "width": 900,
+      "sign": "",
+      "difficulty": 4,
+      "skills": [
+        "moving platforms",
+        "momentum",
+        "disappearing platforms"
+      ],
+      "notes": "Board the carriage and ride it across the open machinery before jumping to the exit. The carrier's travel phase forces a timed transfer; use the narrower moving deck to set up the next landing.",
+      "spawn": {
+        "x": 55,
+        "y": 456
+      },
+      "solids": [
+        {
+          "x": 0,
+          "y": 456,
+          "w": 150,
+          "h": 20,
+          "kind": "solid",
+          "id": "assembly-line-route-1"
+        },
+        {
+          "x": 225,
+          "y": 418,
+          "w": 85,
+          "h": 20,
+          "kind": "solid",
+          "id": "assembly-line-route-2"
+        },
+        {
+          "x": 360,
+          "y": 425,
+          "w": 64,
+          "h": 20,
+          "kind": "moving",
+          "motion": {
+            "dx": 180,
+            "dy": -52,
+            "period": 2350,
+            "phase": 0.12,
+            "endpointPause": 180,
+            "curve": "linear"
+          },
+          "id": "assembly-line-route-3",
+          "visualVariant": "moving"
+        },
+        {
+          "x": 670,
+          "y": 395,
+          "w": 71,
+          "h": 20,
+          "kind": "moving",
+          "id": "assembly-line-route-4",
+          "visualVariant": "moving",
+          "motion": {
+            "dx": 54,
+            "dy": 28,
+            "period": 2250,
+            "phase": 0.55,
+            "endpointPause": 150
+          }
+        },
+        {
+          "x": 830,
+          "y": 456,
+          "w": 70,
+          "h": 20,
+          "kind": "solid",
+          "id": "assembly-line-route-5"
+        }
+      ],
+      "hazards": [
+        {
+          "id": "assembly-line-pit",
+          "x": 150,
+          "y": 560,
+          "w": 750,
+          "h": 20,
+          "kind": "spike"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "assembly-line-clip-1",
+          "x": 267,
+          "y": 386,
+          "kind": "clip"
+        },
+        {
+          "id": "assembly-line-clip-2",
+          "x": 402,
+          "y": 393,
+          "kind": "clip"
+        },
+        {
+          "id": "assembly-line-clip-3",
+          "x": 717,
+          "y": 363,
+          "kind": "clip"
+        },
+        {
+          "id": "assembly-line-milk",
+          "x": 402,
+          "y": 365,
+          "kind": "milk"
+        }
+      ],
+      "decorations": [
+        {
+          "id": "assembly-line-props",
+          "kind": "reactor",
+          "x": 225,
+          "y": 423,
+          "alpha": 0.45
+        }
+      ],
+      "checkpoints": [
+        {
+          "id": "first-shift-cp-03",
+          "name": "The Assembly Line Autosave",
+          "x": 55,
+          "y": 456,
+          "respawn": {
+            "x": 55,
+            "y": 456
+          },
+          "activation": {
+            "x": 29,
+            "y": 35
+          }
+        }
+      ]
+    },
+    {
+      "id": "server-room",
+      "name": "The Server Room",
+      "width": 840,
+      "sign": "",
+      "difficulty": 5,
+      "skills": [
+        "low-clearance movement",
+        "laser timing",
+        "precision"
+      ],
+      "notes": "Make a short hop under the ceiling, pass the laser and leave the collapsing deck. The carrier's travel phase forces a timed transfer; use the narrower moving deck to set up the next landing.",
+      "spawn": {
+        "x": 55,
+        "y": 456
+      },
+      "solids": [
+        {
+          "x": 0,
+          "y": 456,
+          "w": 150,
+          "h": 20,
+          "kind": "solid",
+          "id": "server-room-route-1"
+        },
+        {
+          "x": 235,
+          "y": 430,
+          "w": 100,
+          "h": 20,
+          "kind": "solid",
+          "id": "server-room-route-2"
+        },
+        {
+          "x": 375,
+          "y": 355,
+          "w": 108,
+          "h": 20,
+          "kind": "solid",
+          "id": "server-room-route-3"
+        },
+        {
+          "x": 420,
+          "y": 456,
+          "w": 90,
+          "h": 20,
+          "kind": "solid",
+          "id": "server-room-route-4"
+        },
+        {
+          "x": 610,
+          "y": 413,
+          "w": 76,
+          "h": 18,
+          "kind": "vanish",
+          "disappearDelay": 700,
+          "warningDuration": 280,
+          "reappearDelay": 1600,
+          "id": "server-room-route-5"
+        },
+        {
+          "x": 760,
+          "y": 456,
+          "w": 80,
+          "h": 20,
+          "kind": "solid",
+          "id": "server-room-route-6"
+        }
+      ],
+      "hazards": [
+        {
+          "id": "server-room-pit",
+          "x": 150,
+          "y": 560,
+          "w": 690,
+          "h": 20,
+          "kind": "spike"
+        },
+        {
+          "id": "server-room-laser",
+          "x": 485,
+          "y": 310,
+          "w": 12,
+          "h": 120,
+          "kind": "laser",
+          "timing": {
+            "active": 800,
+            "inactive": 2000,
+            "warning": 350,
+            "phase": 0.35
+          }
+        }
+      ],
+      "pickups": [
+        {
+          "id": "server-room-clip-1",
+          "x": 285,
+          "y": 398,
+          "kind": "clip"
+        },
+        {
+          "id": "server-room-clip-2",
+          "x": 435,
+          "y": 323,
+          "kind": "clip"
+        },
+        {
+          "id": "server-room-clip-3",
+          "x": 470,
+          "y": 424,
+          "kind": "clip"
+        },
+        {
+          "id": "server-room-clip-4",
+          "x": 652,
+          "y": 381,
+          "kind": "clip"
+        }
+      ],
+      "decorations": [
+        {
+          "id": "server-room-props",
+          "kind": "monitors",
+          "x": 210,
+          "y": 423,
+          "alpha": 0.45
+        }
+      ],
+      "checkpoints": [
+        {
+          "id": "first-shift-cp-04",
+          "name": "The Server Room Autosave",
+          "x": 55,
+          "y": 456,
+          "respawn": {
+            "x": 55,
+            "y": 456
+          },
+          "activation": {
+            "x": 29,
+            "y": 35
+          }
+        }
+      ]
+    },
+    {
+      "id": "upload-rush",
+      "name": "Upload Rush",
+      "width": 960,
+      "sign": "",
+      "difficulty": 5,
+      "skills": [
+        "combined movement",
+        "precision",
+        "timing",
+        "wall jumps"
+      ],
+      "notes": "Chain a collapsing deck into a wall kick and carriage transfer before publishing. The carrier's travel phase forces a timed transfer; use the narrower moving deck to set up the next landing.",
+      "spawn": {
+        "x": 55,
+        "y": 456
+      },
+      "solids": [
+        {
+          "x": 0,
+          "y": 456,
+          "w": 145,
+          "h": 20,
+          "kind": "solid",
+          "id": "upload-rush-route-1"
+        },
+        {
+          "x": 240,
+          "y": 415,
+          "w": 74,
+          "h": 18,
+          "kind": "vanish",
+          "disappearDelay": 650,
+          "warningDuration": 280,
+          "reappearDelay": 1600,
+          "id": "upload-rush-route-2"
+        },
+        {
+          "x": 400,
+          "y": 366,
+          "w": 81,
+          "h": 20,
+          "kind": "solid",
+          "id": "upload-rush-route-3"
+        },
+        {
+          "x": 555,
+          "y": 265,
+          "w": 28,
+          "h": 220,
+          "kind": "wall",
+          "id": "upload-rush-route-4"
+        },
+        {
+          "x": 583,
+          "y": 266,
+          "w": 81,
+          "h": 20,
+          "kind": "solid",
+          "id": "upload-rush-route-5"
+        },
+        {
+          "x": 720,
+          "y": 340,
+          "w": 54,
+          "h": 20,
+          "kind": "moving",
+          "motion": {
+            "dx": 132,
+            "dy": 46,
+            "period": 2250,
+            "phase": 0.38,
+            "endpointPause": 140,
+            "curve": "linear"
+          },
+          "id": "upload-rush-route-6",
+          "visualVariant": "moving"
+        },
+        {
+          "x": 900,
+          "y": 456,
+          "w": 60,
+          "h": 20,
+          "kind": "solid",
+          "id": "upload-rush-route-7"
+        }
+      ],
+      "hazards": [
+        {
+          "id": "upload-rush-pit",
+          "x": 145,
+          "y": 560,
+          "w": 815,
+          "h": 20,
+          "kind": "spike"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "upload-rush-clip-1",
+          "x": 281,
+          "y": 383,
+          "kind": "clip"
+        },
+        {
+          "id": "upload-rush-clip-2",
+          "x": 445,
+          "y": 334,
+          "kind": "clip"
+        },
+        {
+          "id": "upload-rush-clip-3",
+          "x": 628,
+          "y": 234,
+          "kind": "clip"
+        },
+        {
+          "id": "upload-rush-clip-4",
+          "x": 756,
+          "y": 308,
+          "kind": "clip"
+        },
+        {
+          "id": "upload-rush-milk",
+          "x": 756,
+          "y": 280,
+          "kind": "milk"
+        }
+      ],
+      "decorations": [
+        {
+          "id": "upload-rush-props",
+          "kind": "cables",
+          "x": 240,
+          "y": 423,
+          "alpha": 0.45
+        }
+      ],
+      "checkpoints": [
+        {
+          "id": "first-shift-cp-05",
+          "name": "Upload Rush Autosave",
+          "x": 55,
+          "y": 456,
+          "respawn": {
+            "x": 55,
+            "y": 456
+          },
+          "activation": {
+            "x": 29,
+            "y": 35
+          }
+        }
+      ]
+    }
+  ]
+}

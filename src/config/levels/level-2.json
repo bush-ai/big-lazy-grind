@@ -1,0 +1,1061 @@
+{
+  "id": "level-2",
+  "name": "The Algorithm",
+  "version": 8,
+  "height": 810,
+  "start": {
+    "x": 55,
+    "y": 456
+  },
+  "finish": {
+    "x": 918,
+    "y": 456
+  },
+  "completion": {
+    "title": "ALGORITHM DEFEATED",
+    "subtitle": "The clips are finally getting views."
+  },
+  "background": [
+    {
+      "spacing": 340,
+      "parallax": 0.14,
+      "color": "#15132d"
+    },
+    {
+      "spacing": 210,
+      "parallax": 0.37,
+      "color": "#252249"
+    },
+    {
+      "spacing": 130,
+      "parallax": 0.65,
+      "color": "#34345b"
+    }
+  ],
+  "sections": [
+    {
+      "id": "network-entry",
+      "name": "Enter the Network",
+      "width": 860,
+      "difficulty": 4,
+      "skills": [
+        "flowing jumps",
+        "route choice"
+      ],
+      "notes": "Leapfrog two collapsing signal decks and land on the fixed receiver. The carrier's travel phase forces a timed transfer; use the narrower moving deck to set up the next landing.",
+      "sign": "",
+      "spawn": {
+        "x": 55,
+        "y": 456
+      },
+      "solids": [
+        {
+          "x": 0,
+          "y": 456,
+          "w": 145,
+          "h": 20,
+          "kind": "solid",
+          "id": "network-entry-route-1"
+        },
+        {
+          "x": 235,
+          "y": 412,
+          "w": 68,
+          "h": 18,
+          "kind": "vanish",
+          "disappearDelay": 650,
+          "warningDuration": 280,
+          "reappearDelay": 1600,
+          "id": "network-entry-route-2"
+        },
+        {
+          "x": 390,
+          "y": 359,
+          "w": 64,
+          "h": 18,
+          "kind": "vanish",
+          "disappearDelay": 580,
+          "warningDuration": 280,
+          "reappearDelay": 1600,
+          "id": "network-entry-route-3"
+        },
+        {
+          "x": 555,
+          "y": 408,
+          "w": 65,
+          "h": 20,
+          "kind": "moving",
+          "id": "network-entry-route-4",
+          "visualVariant": "moving",
+          "motion": {
+            "dx": 72,
+            "dy": -30,
+            "period": 2150,
+            "phase": 0.22,
+            "endpointPause": 130,
+            "curve": "linear"
+          }
+        },
+        {
+          "x": 760,
+          "y": 456,
+          "w": 100,
+          "h": 20,
+          "kind": "solid",
+          "id": "network-entry-route-5"
+        }
+      ],
+      "hazards": [
+        {
+          "id": "network-entry-pit",
+          "x": 145,
+          "y": 560,
+          "w": 715,
+          "h": 20,
+          "kind": "spike"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "network-entry-clip-1",
+          "x": 273,
+          "y": 380,
+          "kind": "clip"
+        },
+        {
+          "id": "network-entry-clip-2",
+          "x": 426,
+          "y": 327,
+          "kind": "clip"
+        },
+        {
+          "id": "network-entry-clip-3",
+          "x": 600,
+          "y": 376,
+          "kind": "clip"
+        }
+      ],
+      "decorations": [
+        {
+          "id": "network-racks",
+          "kind": "racks",
+          "x": 215,
+          "y": 430,
+          "scale": 0.85,
+          "alpha": 0.44
+        },
+        {
+          "id": "network-monitors",
+          "kind": "monitors",
+          "x": 602,
+          "y": 325,
+          "scale": 0.85,
+          "alpha": 0.44
+        }
+      ]
+    },
+    {
+      "id": "data-stream",
+      "name": "Data Stream",
+      "width": 900,
+      "difficulty": 5,
+      "skills": [
+        "moving platforms",
+        "rhythm",
+        "double jumps"
+      ],
+      "notes": "Ride a moving data carrier directly onto an unstable elevated transfer. The carrier's travel phase forces a timed transfer; use the narrower moving deck to set up the next landing.",
+      "sign": "",
+      "spawn": {
+        "x": 55,
+        "y": 456
+      },
+      "checkpoints": [
+        {
+          "id": "level-2-cp-01",
+          "name": "Data Stream Autosave",
+          "x": 55,
+          "y": 456,
+          "respawn": {
+            "x": 55,
+            "y": 456
+          },
+          "activation": {
+            "x": 29,
+            "y": 35
+          }
+        }
+      ],
+      "solids": [
+        {
+          "x": 0,
+          "y": 456,
+          "w": 145,
+          "h": 20,
+          "kind": "solid",
+          "id": "data-stream-route-1"
+        },
+        {
+          "x": 235,
+          "y": 418,
+          "w": 51,
+          "h": 20,
+          "kind": "moving",
+          "motion": {
+            "dx": 158,
+            "dy": -72,
+            "period": 2250,
+            "phase": 0.38,
+            "endpointPause": 120,
+            "curve": "linear"
+          },
+          "id": "data-stream-route-2",
+          "visualVariant": "moving"
+        },
+        {
+          "x": 465,
+          "y": 350,
+          "w": 64,
+          "h": 18,
+          "kind": "vanish",
+          "disappearDelay": 560,
+          "warningDuration": 280,
+          "reappearDelay": 1600,
+          "id": "data-stream-route-3"
+        },
+        {
+          "x": 620,
+          "y": 407,
+          "w": 61,
+          "h": 20,
+          "kind": "moving",
+          "id": "data-stream-route-4",
+          "visualVariant": "moving",
+          "motion": {
+            "dx": 72,
+            "dy": 32,
+            "period": 2100,
+            "phase": 0.68,
+            "endpointPause": 120
+          }
+        },
+        {
+          "x": 810,
+          "y": 456,
+          "w": 90,
+          "h": 20,
+          "kind": "solid",
+          "id": "data-stream-route-5"
+        }
+      ],
+      "hazards": [
+        {
+          "id": "data-stream-pit",
+          "x": 145,
+          "y": 560,
+          "w": 755,
+          "h": 20,
+          "kind": "spike"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "data-stream-clip-1",
+          "x": 270,
+          "y": 386,
+          "kind": "clip"
+        },
+        {
+          "id": "data-stream-clip-2",
+          "x": 501,
+          "y": 318,
+          "kind": "clip"
+        },
+        {
+          "id": "data-stream-clip-3",
+          "x": 662,
+          "y": 375,
+          "kind": "clip"
+        },
+        {
+          "id": "data-stream-milk",
+          "x": 270,
+          "y": 358,
+          "kind": "milk"
+        }
+      ],
+      "decorations": [
+        {
+          "id": "stream-reactor",
+          "kind": "reactor",
+          "x": 225,
+          "y": 430,
+          "scale": 0.85,
+          "alpha": 0.44
+        },
+        {
+          "id": "stream-cables",
+          "kind": "cables",
+          "x": 630,
+          "y": 290,
+          "scale": 0.85,
+          "alpha": 0.44
+        }
+      ]
+    },
+    {
+      "id": "glitch-corridor",
+      "name": "Glitch Corridor",
+      "width": 880,
+      "difficulty": 5,
+      "skills": [
+        "vanishing decks",
+        "precision landing"
+      ],
+      "notes": "Commit to a short chain of collapsing platforms with alternating heights.",
+      "sign": "",
+      "spawn": {
+        "x": 55,
+        "y": 456
+      },
+      "checkpoints": [
+        {
+          "id": "level-2-cp-02",
+          "name": "Glitch Corridor Autosave",
+          "x": 55,
+          "y": 456,
+          "respawn": {
+            "x": 55,
+            "y": 456
+          },
+          "activation": {
+            "x": 29,
+            "y": 35
+          }
+        }
+      ],
+      "solids": [
+        {
+          "x": 0,
+          "y": 456,
+          "w": 150,
+          "h": 20,
+          "kind": "solid",
+          "id": "glitch-corridor-route-1"
+        },
+        {
+          "x": 230,
+          "y": 416,
+          "w": 60,
+          "h": 18,
+          "kind": "vanish",
+          "disappearDelay": 500,
+          "warningDuration": 280,
+          "reappearDelay": 1600,
+          "id": "glitch-corridor-route-2"
+        },
+        {
+          "x": 385,
+          "y": 350,
+          "w": 61,
+          "h": 18,
+          "kind": "vanish",
+          "disappearDelay": 500,
+          "warningDuration": 280,
+          "reappearDelay": 1600,
+          "id": "glitch-corridor-route-3"
+        },
+        {
+          "x": 550,
+          "y": 400,
+          "w": 58,
+          "h": 18,
+          "kind": "vanish",
+          "disappearDelay": 480,
+          "warningDuration": 280,
+          "reappearDelay": 1600,
+          "id": "glitch-corridor-route-4"
+        },
+        {
+          "x": 720,
+          "y": 456,
+          "w": 160,
+          "h": 20,
+          "kind": "solid",
+          "id": "glitch-corridor-route-5"
+        }
+      ],
+      "hazards": [
+        {
+          "id": "glitch-corridor-pit",
+          "x": 150,
+          "y": 560,
+          "w": 730,
+          "h": 20,
+          "kind": "spike"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "glitch-corridor-clip-1",
+          "x": 263,
+          "y": 384,
+          "kind": "clip"
+        },
+        {
+          "id": "glitch-corridor-clip-2",
+          "x": 419,
+          "y": 318,
+          "kind": "clip"
+        },
+        {
+          "id": "glitch-corridor-clip-3",
+          "x": 582,
+          "y": 368,
+          "kind": "clip"
+        }
+      ],
+      "decorations": [
+        {
+          "id": "glitch-monitors",
+          "kind": "monitors",
+          "x": 220,
+          "y": 430,
+          "scale": 0.85,
+          "alpha": 0.44
+        },
+        {
+          "id": "glitch-cables",
+          "kind": "cables",
+          "x": 616,
+          "y": 280,
+          "scale": 0.85,
+          "alpha": 0.44
+        }
+      ]
+    },
+    {
+      "id": "engagement-trap",
+      "name": "Engagement Trap",
+      "width": 900,
+      "difficulty": 5,
+      "skills": [
+        "hazard observation",
+        "controlled drops"
+      ],
+      "notes": "Hop under the overhang and time the laser before jumping to the glitch deck. The carrier's travel phase forces a timed transfer; use the narrower moving deck to set up the next landing.",
+      "sign": "",
+      "spawn": {
+        "x": 55,
+        "y": 456
+      },
+      "checkpoints": [
+        {
+          "id": "level-2-cp-03",
+          "name": "Engagement Trap Autosave",
+          "x": 55,
+          "y": 456,
+          "respawn": {
+            "x": 55,
+            "y": 456
+          },
+          "activation": {
+            "x": 29,
+            "y": 35
+          }
+        }
+      ],
+      "solids": [
+        {
+          "x": 0,
+          "y": 456,
+          "w": 145,
+          "h": 20,
+          "kind": "solid",
+          "id": "engagement-trap-route-1"
+        },
+        {
+          "x": 215,
+          "y": 430,
+          "w": 80,
+          "h": 20,
+          "kind": "solid",
+          "id": "engagement-trap-route-2"
+        },
+        {
+          "x": 180,
+          "y": 350,
+          "w": 85,
+          "h": 20,
+          "kind": "solid",
+          "id": "engagement-trap-route-3"
+        },
+        {
+          "x": 380,
+          "y": 455,
+          "w": 54,
+          "h": 20,
+          "kind": "moving",
+          "id": "engagement-trap-route-4",
+          "visualVariant": "moving",
+          "motion": {
+            "dx": 66,
+            "dy": -38,
+            "period": 2050,
+            "phase": 0.14,
+            "endpointPause": 100,
+            "curve": "linear"
+          }
+        },
+        {
+          "x": 550,
+          "y": 400,
+          "w": 62,
+          "h": 18,
+          "kind": "vanish",
+          "disappearDelay": 500,
+          "warningDuration": 280,
+          "reappearDelay": 1600,
+          "id": "engagement-trap-route-5"
+        },
+        {
+          "x": 750,
+          "y": 456,
+          "w": 150,
+          "h": 20,
+          "kind": "solid",
+          "id": "engagement-trap-route-6"
+        }
+      ],
+      "hazards": [
+        {
+          "id": "engagement-trap-pit",
+          "x": 145,
+          "y": 560,
+          "w": 755,
+          "h": 20,
+          "kind": "spike"
+        },
+        {
+          "id": "engagement-trap-laser",
+          "x": 625,
+          "y": 310,
+          "w": 12,
+          "h": 120,
+          "kind": "laser",
+          "timing": {
+            "active": 800,
+            "inactive": 2000,
+            "warning": 350,
+            "phase": 0.35
+          }
+        }
+      ],
+      "pickups": [
+        {
+          "id": "engagement-trap-clip-1",
+          "x": 260,
+          "y": 398,
+          "kind": "clip"
+        },
+        {
+          "id": "engagement-trap-clip-2",
+          "x": 227,
+          "y": 318,
+          "kind": "clip"
+        },
+        {
+          "id": "engagement-trap-clip-3",
+          "x": 417,
+          "y": 423,
+          "kind": "clip"
+        },
+        {
+          "id": "engagement-trap-clip-4",
+          "x": 585,
+          "y": 368,
+          "kind": "clip"
+        }
+      ],
+      "decorations": [
+        {
+          "id": "trap-monitors",
+          "kind": "monitors",
+          "x": 225,
+          "y": 430,
+          "scale": 0.85,
+          "alpha": 0.44
+        },
+        {
+          "id": "trap-crates",
+          "kind": "crates",
+          "x": 630,
+          "y": 430,
+          "scale": 0.85,
+          "alpha": 0.44
+        }
+      ]
+    },
+    {
+      "id": "signal-tower",
+      "name": "Signal Tower",
+      "width": 860,
+      "difficulty": 6,
+      "skills": [
+        "vertical route choice",
+        "wall jumps",
+        "moving platforms"
+      ],
+      "notes": "Wall jump out of the signal shaft onto a disappearing exit. The carrier's travel phase forces a timed transfer; use the narrower moving deck to set up the next landing.",
+      "sign": "",
+      "spawn": {
+        "x": 55,
+        "y": 456
+      },
+      "checkpoints": [
+        {
+          "id": "level-2-cp-04",
+          "name": "Signal Tower Autosave",
+          "x": 55,
+          "y": 456,
+          "respawn": {
+            "x": 55,
+            "y": 456
+          },
+          "activation": {
+            "x": 29,
+            "y": 35
+          }
+        }
+      ],
+      "solids": [
+        {
+          "x": 0,
+          "y": 456,
+          "w": 145,
+          "h": 20,
+          "kind": "solid",
+          "id": "signal-tower-route-1"
+        },
+        {
+          "x": 220,
+          "y": 455,
+          "w": 67,
+          "h": 20,
+          "kind": "solid",
+          "id": "signal-tower-route-2"
+        },
+        {
+          "x": 350,
+          "y": 235,
+          "w": 28,
+          "h": 270,
+          "kind": "wall",
+          "id": "signal-tower-route-3"
+        },
+        {
+          "x": 378,
+          "y": 238,
+          "w": 71,
+          "h": 18,
+          "kind": "vanish",
+          "disappearDelay": 520,
+          "warningDuration": 280,
+          "reappearDelay": 1600,
+          "id": "signal-tower-route-4"
+        },
+        {
+          "x": 540,
+          "y": 330,
+          "w": 76,
+          "h": 20,
+          "kind": "solid",
+          "id": "signal-tower-route-5"
+        },
+        {
+          "x": 700,
+          "y": 405,
+          "w": 54,
+          "h": 20,
+          "kind": "moving",
+          "id": "signal-tower-route-6",
+          "visualVariant": "moving",
+          "motion": {
+            "dx": 62,
+            "dy": -50,
+            "period": 2150,
+            "phase": 0.46,
+            "endpointPause": 120,
+            "curve": "linear"
+          }
+        },
+        {
+          "x": 810,
+          "y": 456,
+          "w": 50,
+          "h": 20,
+          "kind": "solid",
+          "id": "signal-tower-route-7"
+        }
+      ],
+      "hazards": [
+        {
+          "id": "signal-tower-pit",
+          "x": 145,
+          "y": 560,
+          "w": 715,
+          "h": 20,
+          "kind": "spike"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "signal-tower-clip-1",
+          "x": 257,
+          "y": 423,
+          "kind": "clip"
+        },
+        {
+          "id": "signal-tower-clip-2",
+          "x": 418,
+          "y": 206,
+          "kind": "clip"
+        },
+        {
+          "id": "signal-tower-clip-3",
+          "x": 582,
+          "y": 298,
+          "kind": "clip"
+        },
+        {
+          "id": "signal-tower-clip-4",
+          "x": 737,
+          "y": 373,
+          "kind": "clip"
+        }
+      ],
+      "decorations": [
+        {
+          "id": "tower-rack-a",
+          "kind": "racks",
+          "x": 215,
+          "y": 430,
+          "scale": 0.85,
+          "alpha": 0.44
+        },
+        {
+          "id": "tower-reactor",
+          "kind": "reactor",
+          "x": 602,
+          "y": 430,
+          "scale": 0.85,
+          "alpha": 0.44
+        }
+      ]
+    },
+    {
+      "id": "viral-surge",
+      "name": "Viral Surge",
+      "width": 910,
+      "difficulty": 6,
+      "skills": [
+        "momentum",
+        "moving platforms",
+        "vanishing platforms"
+      ],
+      "notes": "Transfer from a collapsing takeoff to a moving carrier, then onto a second glitch deck. The carrier's travel phase forces a timed transfer; use the narrower moving deck to set up the next landing.",
+      "sign": "",
+      "spawn": {
+        "x": 55,
+        "y": 456
+      },
+      "checkpoints": [
+        {
+          "id": "level-2-cp-05",
+          "name": "Viral Surge Autosave",
+          "x": 55,
+          "y": 456,
+          "respawn": {
+            "x": 55,
+            "y": 456
+          },
+          "activation": {
+            "x": 29,
+            "y": 35
+          }
+        }
+      ],
+      "solids": [
+        {
+          "x": 0,
+          "y": 456,
+          "w": 145,
+          "h": 20,
+          "kind": "solid",
+          "id": "viral-surge-route-1"
+        },
+        {
+          "x": 230,
+          "y": 410,
+          "w": 61,
+          "h": 18,
+          "kind": "vanish",
+          "disappearDelay": 470,
+          "warningDuration": 280,
+          "reappearDelay": 1600,
+          "id": "viral-surge-route-2"
+        },
+        {
+          "x": 380,
+          "y": 390,
+          "w": 51,
+          "h": 20,
+          "kind": "moving",
+          "motion": {
+            "dx": 166,
+            "dy": -68,
+            "period": 2050,
+            "phase": 0.29,
+            "endpointPause": 100,
+            "curve": "linear"
+          },
+          "id": "viral-surge-route-3",
+          "visualVariant": "moving"
+        },
+        {
+          "x": 640,
+          "y": 350,
+          "w": 57,
+          "h": 18,
+          "kind": "vanish",
+          "disappearDelay": 460,
+          "warningDuration": 280,
+          "reappearDelay": 1600,
+          "id": "viral-surge-route-4"
+        },
+        {
+          "x": 800,
+          "y": 456,
+          "w": 110,
+          "h": 20,
+          "kind": "solid",
+          "id": "viral-surge-route-5"
+        }
+      ],
+      "hazards": [
+        {
+          "id": "viral-surge-pit",
+          "x": 145,
+          "y": 560,
+          "w": 765,
+          "h": 20,
+          "kind": "spike"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "viral-surge-clip-1",
+          "x": 264,
+          "y": 378,
+          "kind": "clip"
+        },
+        {
+          "id": "viral-surge-clip-2",
+          "x": 415,
+          "y": 358,
+          "kind": "clip"
+        },
+        {
+          "id": "viral-surge-clip-3",
+          "x": 672,
+          "y": 318,
+          "kind": "clip"
+        },
+        {
+          "id": "viral-surge-milk",
+          "x": 415,
+          "y": 330,
+          "kind": "milk"
+        }
+      ],
+      "decorations": [
+        {
+          "id": "surge-reactor",
+          "kind": "reactor",
+          "x": 227,
+          "y": 430,
+          "scale": 0.85,
+          "alpha": 0.44
+        },
+        {
+          "id": "surge-camera",
+          "kind": "camera",
+          "x": 637,
+          "y": 430,
+          "scale": 0.85,
+          "alpha": 0.44
+        }
+      ]
+    },
+    {
+      "id": "break-algorithm",
+      "name": "Break the Algorithm",
+      "width": 940,
+      "difficulty": 6,
+      "skills": [
+        "combined movement",
+        "precision",
+        "timing"
+      ],
+      "notes": "Link two glitch decks, wall jump to the upper exit and ride the final carrier. The carrier's travel phase forces a timed transfer; use the narrower moving deck to set up the next landing.",
+      "sign": "",
+      "spawn": {
+        "x": 55,
+        "y": 456
+      },
+      "checkpoints": [
+        {
+          "id": "level-2-cp-06",
+          "name": "Break the Algorithm Autosave",
+          "x": 55,
+          "y": 456,
+          "respawn": {
+            "x": 55,
+            "y": 456
+          },
+          "activation": {
+            "x": 29,
+            "y": 35
+          }
+        }
+      ],
+      "solids": [
+        {
+          "x": 0,
+          "y": 456,
+          "w": 145,
+          "h": 20,
+          "kind": "solid",
+          "id": "break-algorithm-route-1"
+        },
+        {
+          "x": 230,
+          "y": 409,
+          "w": 58,
+          "h": 18,
+          "kind": "vanish",
+          "disappearDelay": 460,
+          "warningDuration": 280,
+          "reappearDelay": 1600,
+          "id": "break-algorithm-route-2"
+        },
+        {
+          "x": 385,
+          "y": 350,
+          "w": 55,
+          "h": 18,
+          "kind": "vanish",
+          "disappearDelay": 440,
+          "warningDuration": 280,
+          "reappearDelay": 1600,
+          "id": "break-algorithm-route-3"
+        },
+        {
+          "x": 545,
+          "y": 230,
+          "w": 28,
+          "h": 230,
+          "kind": "wall",
+          "id": "break-algorithm-route-4"
+        },
+        {
+          "x": 573,
+          "y": 230,
+          "w": 71,
+          "h": 20,
+          "kind": "solid",
+          "id": "break-algorithm-route-5"
+        },
+        {
+          "x": 700,
+          "y": 300,
+          "w": 51,
+          "h": 20,
+          "kind": "moving",
+          "motion": {
+            "dx": 132,
+            "dy": 72,
+            "period": 2150,
+            "phase": 0.58,
+            "endpointPause": 100,
+            "curve": "linear"
+          },
+          "id": "break-algorithm-route-6",
+          "visualVariant": "moving"
+        },
+        {
+          "x": 900,
+          "y": 456,
+          "w": 40,
+          "h": 20,
+          "kind": "solid",
+          "id": "break-algorithm-route-7"
+        }
+      ],
+      "hazards": [
+        {
+          "id": "break-algorithm-pit",
+          "x": 145,
+          "y": 560,
+          "w": 795,
+          "h": 20,
+          "kind": "spike"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "break-algorithm-clip-1",
+          "x": 262,
+          "y": 377,
+          "kind": "clip"
+        },
+        {
+          "id": "break-algorithm-clip-2",
+          "x": 416,
+          "y": 318,
+          "kind": "clip"
+        },
+        {
+          "id": "break-algorithm-clip-3",
+          "x": 613,
+          "y": 198,
+          "kind": "clip"
+        },
+        {
+          "id": "break-algorithm-clip-4",
+          "x": 735,
+          "y": 268,
+          "kind": "clip"
+        }
+      ],
+      "decorations": [
+        {
+          "id": "break-racks",
+          "kind": "racks",
+          "x": 235,
+          "y": 430,
+          "scale": 0.85,
+          "alpha": 0.44
+        },
+        {
+          "id": "break-reactor",
+          "kind": "reactor",
+          "x": 658,
+          "y": 430,
+          "scale": 0.85,
+          "alpha": 0.44
+        }
+      ]
+    }
+  ]
+}

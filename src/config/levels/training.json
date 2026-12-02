@@ -1,0 +1,1333 @@
+{
+  "id": "training-grounds",
+  "name": "Training Grounds",
+  "version": 5,
+  "height": 810,
+  "start": {
+    "x": 70,
+    "y": 456
+  },
+  "finish": {
+    "x": 1370,
+    "y": 456
+  },
+  "completion": {
+    "title": "TRAINING COMPLETE",
+    "subtitle": "CERTIFIED GRINDER"
+  },
+  "background": [
+    {
+      "spacing": 300,
+      "parallax": 0.16,
+      "color": "#14243a"
+    },
+    {
+      "spacing": 192,
+      "parallax": 0.38,
+      "color": "#1c3045"
+    },
+    {
+      "spacing": 128,
+      "parallax": 0.65,
+      "color": "#253748"
+    }
+  ],
+  "sections": [
+    {
+      "id": "clock-in",
+      "width": 330,
+      "sign": "",
+      "checkpoint": {
+        "x": 70,
+        "y": 456
+      },
+      "tutorial": {
+        "number": 1,
+        "title": "Clock In",
+        "instruction": "A / D or LEFT / RIGHT to move.",
+        "controls": [
+          "A",
+          "D",
+          "LEFT",
+          "RIGHT"
+        ],
+        "panel": {
+          "x": -42,
+          "y": -228
+        }
+      },
+      "solids": [
+        {
+          "id": "clock-in-floor",
+          "x": 0,
+          "y": 456,
+          "w": 330,
+          "h": 339,
+          "kind": "solid"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "clock-in-clip-1",
+          "x": 130,
+          "y": 423,
+          "kind": "clip"
+        },
+        {
+          "id": "clock-in-clip-2",
+          "x": 240,
+          "y": 423,
+          "kind": "clip"
+        }
+      ],
+      "hazards": [],
+      "notes": "Move across the safe intake floor and collect clips before clocking in."
+    },
+    {
+      "id": "first-jump",
+      "width": 540,
+      "sign": "",
+      "checkpoint": {
+        "x": 70,
+        "y": 456
+      },
+      "tutorial": {
+        "number": 2,
+        "title": "First Jump",
+        "instruction": "Press SPACE, W or UP to jump.",
+        "controls": [
+          "SPACE",
+          "W",
+          "UP"
+        ],
+        "panel": {
+          "x": -42,
+          "y": -252
+        },
+        "hint": "Follow the clips across the gaps."
+      },
+      "solids": [
+        {
+          "id": "first-jump-start",
+          "x": 0,
+          "y": 456,
+          "w": 150,
+          "h": 339,
+          "kind": "solid"
+        },
+        {
+          "id": "first-jump-step",
+          "x": 205,
+          "y": 432,
+          "w": 110,
+          "h": 22,
+          "kind": "solid"
+        },
+        {
+          "id": "first-jump-end",
+          "x": 375,
+          "y": 456,
+          "w": 165,
+          "h": 339,
+          "kind": "solid"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "first-jump-clip-1",
+          "x": 260,
+          "y": 398,
+          "kind": "clip"
+        },
+        {
+          "id": "first-jump-clip-2",
+          "x": 420,
+          "y": 423,
+          "kind": "clip"
+        }
+      ],
+      "hazards": [],
+      "notes": "Jump the first small gap, then hop up to the raised deck and down to the checkpoint."
+    },
+    {
+      "id": "jump-control",
+      "width": 575,
+      "sign": "",
+      "checkpoint": {
+        "x": 70,
+        "y": 456
+      },
+      "tutorial": {
+        "number": 3,
+        "title": "Jump Control",
+        "instruction": "Tap jump for a short hop. Hold jump to go higher.",
+        "controls": [
+          "SPACE"
+        ],
+        "panel": {
+          "x": -42,
+          "y": -273
+        },
+        "hint": "Tap under the low ceiling. Hold for the ledge."
+      },
+      "solids": [
+        {
+          "id": "jump-control-start",
+          "x": 0,
+          "y": 456,
+          "w": 135,
+          "h": 339,
+          "kind": "solid"
+        },
+        {
+          "id": "jump-control-short",
+          "x": 185,
+          "y": 456,
+          "w": 95,
+          "h": 20,
+          "kind": "solid"
+        },
+        {
+          "id": "jump-control-ceiling",
+          "x": 160,
+          "y": 370,
+          "w": 135,
+          "h": 20,
+          "kind": "solid"
+        },
+        {
+          "id": "jump-control-high",
+          "x": 330,
+          "y": 365,
+          "w": 105,
+          "h": 20,
+          "kind": "solid"
+        },
+        {
+          "id": "jump-control-end",
+          "x": 465,
+          "y": 456,
+          "w": 110,
+          "h": 339,
+          "kind": "solid"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "jump-control-clip-1",
+          "x": 230,
+          "y": 430,
+          "kind": "clip"
+        },
+        {
+          "id": "jump-control-clip-2",
+          "x": 380,
+          "y": 332,
+          "kind": "clip"
+        }
+      ],
+      "hazards": [],
+      "notes": "Tap a short hop under the low ceiling, then hold jump to reach the raised platform."
+    },
+    {
+      "id": "double-jump",
+      "width": 650,
+      "sign": "",
+      "checkpoint": {
+        "x": 70,
+        "y": 456
+      },
+      "tutorial": {
+        "number": 4,
+        "title": "Double Jump",
+        "instruction": "Release and press jump again while airborne.",
+        "controls": [
+          "SPACE"
+        ],
+        "panel": {
+          "x": -42,
+          "y": -265
+        },
+        "hint": "Two presses. Holding the first jump won't do it."
+      },
+      "solids": [
+        {
+          "id": "double-jump-start",
+          "x": 0,
+          "y": 456,
+          "w": 145,
+          "h": 339,
+          "kind": "solid"
+        },
+        {
+          "id": "double-jump-middle",
+          "x": 290,
+          "y": 455,
+          "w": 95,
+          "h": 20,
+          "kind": "solid"
+        },
+        {
+          "id": "double-jump-high",
+          "x": 535,
+          "y": 390,
+          "w": 115,
+          "h": 20,
+          "kind": "solid"
+        },
+        {
+          "id": "double-jump-end",
+          "x": 535,
+          "y": 456,
+          "w": 115,
+          "h": 339,
+          "kind": "solid"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "double-jump-clip-1",
+          "x": 240,
+          "y": 408,
+          "kind": "clip"
+        },
+        {
+          "id": "double-jump-clip-2",
+          "x": 350,
+          "y": 420,
+          "kind": "clip"
+        },
+        {
+          "id": "double-jump-clip-3",
+          "x": 500,
+          "y": 353,
+          "kind": "clip"
+        }
+      ],
+      "hazards": [],
+      "notes": "Jump across to the low platform, then double jump to the raised exit."
+    },
+    {
+      "id": "precision",
+      "width": 650,
+      "sign": "",
+      "checkpoint": {
+        "x": 70,
+        "y": 456
+      },
+      "tutorial": {
+        "number": 5,
+        "title": "Precision Landing",
+        "instruction": "Steer in midair. Release movement to control your landing.",
+        "controls": [
+          "A",
+          "D",
+          "LEFT",
+          "RIGHT"
+        ],
+        "panel": {
+          "x": -42,
+          "y": -251
+        }
+      },
+      "solids": [
+        {
+          "id": "precision-start",
+          "x": 0,
+          "y": 456,
+          "w": 145,
+          "h": 339,
+          "kind": "solid"
+        },
+        {
+          "id": "precision-wide",
+          "x": 230,
+          "y": 423,
+          "w": 92,
+          "h": 20,
+          "kind": "solid"
+        },
+        {
+          "id": "precision-middle",
+          "x": 405,
+          "y": 393,
+          "w": 72,
+          "h": 20,
+          "kind": "solid"
+        },
+        {
+          "id": "precision-end",
+          "x": 550,
+          "y": 456,
+          "w": 100,
+          "h": 339,
+          "kind": "solid"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "precision-clip-1",
+          "x": 275,
+          "y": 391,
+          "kind": "clip"
+        },
+        {
+          "id": "precision-clip-2",
+          "x": 440,
+          "y": 360,
+          "kind": "clip"
+        },
+        {
+          "id": "precision-clip-3",
+          "x": 595,
+          "y": 423,
+          "kind": "clip"
+        }
+      ],
+      "hazards": [],
+      "notes": "Land on two narrowing decks and steer down to the exit."
+    },
+    {
+      "id": "wall-slide",
+      "width": 830,
+      "sign": "",
+      "checkpoint": {
+        "x": 70,
+        "y": 456
+      },
+      "tutorial": {
+        "number": 6,
+        "title": "Wall Slide",
+        "instruction": "Hold toward a wall while falling to slide. Release or press DOWN to let go.",
+        "controls": [
+          "D",
+          "RIGHT",
+          "DOWN"
+        ],
+        "panel": {
+          "x": -42,
+          "y": -224
+        },
+        "hint": "Follow the vertical clip trail down the left face."
+      },
+      "solids": [
+        {
+          "id": "wall-slide-start",
+          "x": 0,
+          "y": 456,
+          "w": 228,
+          "h": 339,
+          "kind": "solid"
+        },
+        {
+          "id": "wall-slide-slide",
+          "x": 341,
+          "y": 410,
+          "w": 44,
+          "h": 195,
+          "kind": "wall"
+        },
+        {
+          "id": "wall-slide-catch",
+          "x": 228,
+          "y": 650,
+          "w": 113,
+          "h": 145,
+          "kind": "solid"
+        },
+        {
+          "id": "wall-slide-base",
+          "x": 341,
+          "y": 650,
+          "w": 187,
+          "h": 145,
+          "kind": "solid"
+        },
+        {
+          "id": "wall-slide-return-a",
+          "x": 475,
+          "y": 586,
+          "w": 100,
+          "h": 22,
+          "kind": "solid"
+        },
+        {
+          "id": "wall-slide-return-b",
+          "x": 582,
+          "y": 520,
+          "w": 85,
+          "h": 22,
+          "kind": "solid"
+        },
+        {
+          "id": "wall-slide-end",
+          "x": 668,
+          "y": 456,
+          "w": 162,
+          "h": 339,
+          "kind": "solid"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "wall-slide-pickup-1",
+          "x": 321,
+          "y": 492,
+          "kind": "clip"
+        },
+        {
+          "id": "wall-slide-pickup-2",
+          "x": 321,
+          "y": 559,
+          "kind": "clip"
+        },
+        {
+          "id": "wall-slide-pickup-3",
+          "x": 321,
+          "y": 621,
+          "kind": "clip"
+        }
+      ],
+      "hazards": []
+    },
+    {
+      "id": "wall-jump",
+      "width": 1120,
+      "sign": "",
+      "checkpoint": {
+        "x": 70,
+        "y": 456
+      },
+      "tutorial": {
+        "number": 7,
+        "title": "Wall Jump",
+        "instruction": "Press JUMP while touching a wall to kick away. Steer toward your landing.",
+        "controls": [
+          "SPACE",
+          "A",
+          "D"
+        ],
+        "panel": {
+          "x": -42,
+          "y": -244
+        },
+        "hint": "Jump just before or after reaching the wall. The timing is forgiving."
+      },
+      "solids": [
+        {
+          "id": "wall-jump-start",
+          "x": 0,
+          "y": 456,
+          "w": 192,
+          "h": 339,
+          "kind": "solid"
+        },
+        {
+          "id": "wall-jump-practice-landing",
+          "x": 222,
+          "y": 427,
+          "w": 93,
+          "h": 22,
+          "kind": "solid"
+        },
+        {
+          "id": "wall-jump-practice-face",
+          "x": 351,
+          "y": 379,
+          "w": 37,
+          "h": 158,
+          "kind": "wall"
+        },
+        {
+          "id": "wall-jump-practice-basin",
+          "x": 192,
+          "y": 538,
+          "w": 231,
+          "h": 257,
+          "kind": "solid"
+        },
+        {
+          "id": "wall-jump-corridor-entry",
+          "x": 433,
+          "y": 452,
+          "w": 111,
+          "h": 22,
+          "kind": "solid"
+        },
+        {
+          "id": "wall-jump-well",
+          "x": 525,
+          "y": 573,
+          "w": 188,
+          "h": 222,
+          "kind": "solid"
+        },
+        {
+          "id": "wall-jump-left",
+          "x": 534,
+          "y": 445,
+          "w": 38,
+          "h": 128,
+          "kind": "wall"
+        },
+        {
+          "id": "wall-jump-right",
+          "x": 705,
+          "y": 334,
+          "w": 41,
+          "h": 239,
+          "kind": "wall"
+        },
+        {
+          "id": "wall-jump-exit-top",
+          "x": 746,
+          "y": 334,
+          "w": 150,
+          "h": 22,
+          "kind": "solid"
+        },
+        {
+          "id": "wall-jump-end",
+          "x": 940,
+          "y": 456,
+          "w": 180,
+          "h": 339,
+          "kind": "solid"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "wall-jump-pickup-1",
+          "x": 334,
+          "y": 463,
+          "kind": "clip"
+        },
+        {
+          "id": "wall-jump-pickup-2",
+          "x": 272,
+          "y": 397,
+          "kind": "clip"
+        },
+        {
+          "id": "wall-jump-pickup-3",
+          "x": 686,
+          "y": 511,
+          "kind": "clip"
+        },
+        {
+          "id": "wall-jump-pickup-4",
+          "x": 592,
+          "y": 431,
+          "kind": "clip"
+        },
+        {
+          "id": "wall-jump-pickup-5",
+          "x": 737,
+          "y": 305,
+          "kind": "clip"
+        }
+      ],
+      "hazards": []
+    },
+    {
+      "id": "wall-bounce",
+      "name": "Wall Bounce",
+      "width": 740,
+      "sign": "",
+      "checkpoint": {
+        "x": 70,
+        "y": 456
+      },
+      "tutorial": {
+        "number": 8,
+        "title": "WALL BOUNCE",
+        "instruction": "Hold toward a wall and press JUMP to bounce away. Steer toward the other wall and repeat.",
+        "controls": [
+          "SPACE",
+          "A",
+          "D"
+        ],
+        "panel": {
+          "x": -42,
+          "y": -220
+        },
+        "hint": "Jump just before or after you touch the wall. Change direction as you travel."
+      },
+      "solids": [
+        {
+          "id": "wall-bounce-start",
+          "x": 0,
+          "y": 456,
+          "w": 435,
+          "h": 339,
+          "kind": "solid"
+        },
+        {
+          "id": "wall-bounce-left",
+          "x": 245,
+          "y": 65,
+          "w": 30,
+          "h": 355,
+          "kind": "wall"
+        },
+        {
+          "id": "wall-bounce-right",
+          "x": 435,
+          "y": 55,
+          "w": 30,
+          "h": 460,
+          "kind": "wall"
+        },
+        {
+          "id": "wall-bounce-exit",
+          "x": 465,
+          "y": 55,
+          "w": 100,
+          "h": 18,
+          "kind": "solid"
+        },
+        {
+          "id": "wall-bounce-end",
+          "x": 565,
+          "y": 456,
+          "w": 175,
+          "h": 339,
+          "kind": "solid"
+        }
+      ],
+      "hazards": [
+        {
+          "id": "wall-bounce-pit",
+          "x": 245,
+          "y": 580,
+          "w": 320,
+          "h": 20,
+          "kind": "spike"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "wall-bounce-clip-1",
+          "x": 310,
+          "y": 435,
+          "kind": "clip"
+        },
+        {
+          "id": "wall-bounce-clip-2",
+          "x": 390,
+          "y": 335,
+          "kind": "clip"
+        },
+        {
+          "id": "wall-bounce-clip-3",
+          "x": 325,
+          "y": 250,
+          "kind": "clip"
+        }
+      ]
+    },
+    {
+      "id": "drop-through",
+      "width": 905,
+      "sign": "",
+      "checkpoint": {
+        "x": 70,
+        "y": 456
+      },
+      "tutorial": {
+        "number": 9,
+        "title": "Drop Through",
+        "instruction": "Press S or DOWN to drop through thin platforms.",
+        "controls": [
+          "S",
+          "DOWN"
+        ],
+        "panel": {
+          "x": -42,
+          "y": -216
+        },
+        "hint": "Hold down to pass through more than one deck."
+      },
+      "solids": [
+        {
+          "id": "drop-through-start",
+          "x": 0,
+          "y": 456,
+          "w": 208,
+          "h": 339,
+          "kind": "solid"
+        },
+        {
+          "id": "drop-through-deck-a",
+          "x": 208,
+          "y": 456,
+          "w": 216,
+          "h": 12,
+          "kind": "oneway"
+        },
+        {
+          "id": "drop-through-deck-b",
+          "x": 240,
+          "y": 512,
+          "w": 184,
+          "h": 12,
+          "kind": "oneway"
+        },
+        {
+          "id": "drop-through-deck-c",
+          "x": 275,
+          "y": 569,
+          "w": 149,
+          "h": 12,
+          "kind": "oneway"
+        },
+        {
+          "id": "drop-through-bottom",
+          "x": 208,
+          "y": 632,
+          "w": 311,
+          "h": 163,
+          "kind": "solid"
+        },
+        {
+          "id": "drop-through-chute",
+          "x": 424,
+          "y": 322,
+          "w": 38,
+          "h": 266,
+          "kind": "wall"
+        },
+        {
+          "id": "drop-through-out-a",
+          "x": 521,
+          "y": 573,
+          "w": 117,
+          "h": 22,
+          "kind": "solid"
+        },
+        {
+          "id": "drop-through-out-b",
+          "x": 635,
+          "y": 506,
+          "w": 100,
+          "h": 22,
+          "kind": "solid"
+        },
+        {
+          "id": "drop-through-end",
+          "x": 737,
+          "y": 456,
+          "w": 168,
+          "h": 339,
+          "kind": "solid"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "drop-through-pickup-1",
+          "x": 341,
+          "y": 440,
+          "kind": "clip"
+        },
+        {
+          "id": "drop-through-pickup-2",
+          "x": 361,
+          "y": 498,
+          "kind": "clip"
+        },
+        {
+          "id": "drop-through-pickup-3",
+          "x": 376,
+          "y": 555,
+          "kind": "clip"
+        },
+        {
+          "id": "drop-through-pickup-4",
+          "x": 394,
+          "y": 610,
+          "kind": "clip"
+        }
+      ],
+      "hazards": []
+    },
+    {
+      "id": "moving-platforms",
+      "width": 1110,
+      "sign": "",
+      "checkpoint": {
+        "x": 70,
+        "y": 456
+      },
+      "tutorial": {
+        "number": 10,
+        "title": "Moving Platforms",
+        "instruction": "Time your jump. Ride the platform to the next landing.",
+        "controls": [],
+        "panel": {
+          "x": -42,
+          "y": -252
+        }
+      },
+      "solids": [
+        {
+          "id": "moving-platforms-start",
+          "x": 0,
+          "y": 456,
+          "w": 221,
+          "h": 339,
+          "kind": "solid"
+        },
+        {
+          "id": "moving-platforms-horizontal",
+          "x": 273,
+          "y": 411,
+          "w": 112,
+          "h": 20,
+          "kind": "moving",
+          "motion": {
+            "dx": 151,
+            "dy": 0,
+            "period": 4200
+          }
+        },
+        {
+          "id": "moving-platforms-transfer",
+          "x": 585,
+          "y": 406,
+          "w": 123,
+          "h": 22,
+          "kind": "solid"
+        },
+        {
+          "id": "moving-platforms-vertical",
+          "x": 763,
+          "y": 400,
+          "w": 104,
+          "h": 20,
+          "kind": "moving",
+          "motion": {
+            "dx": 0,
+            "dy": -104,
+            "period": 4500
+          }
+        },
+        {
+          "id": "moving-platforms-upper-dock",
+          "x": 905,
+          "y": 322,
+          "w": 90,
+          "h": 22,
+          "kind": "solid"
+        },
+        {
+          "id": "moving-platforms-end",
+          "x": 1018,
+          "y": 456,
+          "w": 92,
+          "h": 339,
+          "kind": "solid"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "moving-platforms-pickup-1",
+          "x": 327,
+          "y": 378,
+          "kind": "clip"
+        },
+        {
+          "id": "moving-platforms-pickup-2",
+          "x": 647,
+          "y": 376,
+          "kind": "clip"
+        },
+        {
+          "id": "moving-platforms-pickup-3",
+          "x": 817,
+          "y": 261,
+          "kind": "clip"
+        }
+      ],
+      "hazards": []
+    },
+    {
+      "id": "disappearing",
+      "width": 1050,
+      "sign": "",
+      "checkpoint": {
+        "x": 70,
+        "y": 456
+      },
+      "tutorial": {
+        "number": 11,
+        "title": "Disappearing Platforms",
+        "instruction": "Keep moving. These platforms won't last forever.",
+        "controls": [],
+        "panel": {
+          "x": -42,
+          "y": -246
+        }
+      },
+      "solids": [
+        {
+          "id": "disappearing-start",
+          "x": 0,
+          "y": 456,
+          "w": 203,
+          "h": 339,
+          "kind": "solid"
+        },
+        {
+          "id": "disappearing-intro",
+          "x": 260,
+          "y": 426,
+          "w": 108,
+          "h": 17,
+          "kind": "vanish"
+        },
+        {
+          "id": "disappearing-safe",
+          "x": 424,
+          "y": 414,
+          "w": 119,
+          "h": 22,
+          "kind": "solid"
+        },
+        {
+          "id": "disappearing-chain-a",
+          "x": 591,
+          "y": 412,
+          "w": 84,
+          "h": 17,
+          "kind": "vanish"
+        },
+        {
+          "id": "disappearing-chain-b",
+          "x": 728,
+          "y": 389,
+          "w": 78,
+          "h": 17,
+          "kind": "vanish"
+        },
+        {
+          "id": "disappearing-chain-c",
+          "x": 852,
+          "y": 413,
+          "w": 72,
+          "h": 17,
+          "kind": "vanish"
+        },
+        {
+          "id": "disappearing-end",
+          "x": 973,
+          "y": 456,
+          "w": 77,
+          "h": 339,
+          "kind": "solid"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "disappearing-pickup-1",
+          "x": 312,
+          "y": 397,
+          "kind": "clip"
+        },
+        {
+          "id": "disappearing-pickup-2",
+          "x": 632,
+          "y": 384,
+          "kind": "clip"
+        },
+        {
+          "id": "disappearing-pickup-3",
+          "x": 767,
+          "y": 361,
+          "kind": "clip"
+        },
+        {
+          "id": "disappearing-pickup-4",
+          "x": 889,
+          "y": 384,
+          "kind": "clip"
+        }
+      ],
+      "hazards": []
+    },
+    {
+      "id": "hazards",
+      "width": 1275,
+      "sign": "",
+      "checkpoint": {
+        "x": 70,
+        "y": 456
+      },
+      "tutorial": {
+        "number": 12,
+        "title": "Hazards",
+        "instruction": "Avoid spikes and lasers. Time your jumps.",
+        "controls": [],
+        "panel": {
+          "x": -42,
+          "y": -230
+        },
+        "hint": "Watch the moving laser from the safe deck."
+      },
+      "solids": [
+        {
+          "id": "hazards-start",
+          "x": 0,
+          "y": 456,
+          "w": 215,
+          "h": 339,
+          "kind": "solid"
+        },
+        {
+          "id": "hazards-spike-end",
+          "x": 339,
+          "y": 456,
+          "w": 189,
+          "h": 339,
+          "kind": "solid"
+        },
+        {
+          "id": "hazards-laser-end",
+          "x": 625,
+          "y": 456,
+          "w": 206,
+          "h": 339,
+          "kind": "solid"
+        },
+        {
+          "id": "hazards-moving-catch",
+          "x": 899,
+          "y": 413,
+          "w": 110,
+          "h": 22,
+          "kind": "solid"
+        },
+        {
+          "id": "hazards-end",
+          "x": 1067,
+          "y": 456,
+          "w": 208,
+          "h": 339,
+          "kind": "solid"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "hazards-pickup-1",
+          "x": 274,
+          "y": 395,
+          "kind": "clip"
+        },
+        {
+          "id": "hazards-pickup-2",
+          "x": 573,
+          "y": 397,
+          "kind": "clip"
+        },
+        {
+          "id": "hazards-pickup-3",
+          "x": 974,
+          "y": 380,
+          "kind": "clip"
+        }
+      ],
+      "hazards": [
+        {
+          "id": "hazards-pit",
+          "x": 215,
+          "y": 492,
+          "w": 124,
+          "h": 25,
+          "kind": "spike"
+        },
+        {
+          "id": "hazards-stationary",
+          "x": 528,
+          "y": 449,
+          "w": 97,
+          "h": 12,
+          "kind": "laser"
+        },
+        {
+          "id": "hazards-moving",
+          "x": 862,
+          "y": 465,
+          "w": 92,
+          "h": 12,
+          "kind": "laser",
+          "motion": {
+            "dx": 36,
+            "dy": -89,
+            "period": 4900
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-exam",
+      "width": 1450,
+      "sign": "",
+      "checkpoint": {
+        "x": 70,
+        "y": 456
+      },
+      "tutorial": {
+        "number": 13,
+        "title": "Final Exam",
+        "instruction": "Time to prove you're not Big Lazy.",
+        "controls": [],
+        "panel": {
+          "x": -42,
+          "y": -253
+        }
+      },
+      "solids": [
+        {
+          "id": "final-exam-start",
+          "x": 0,
+          "y": 456,
+          "w": 155,
+          "h": 339,
+          "kind": "solid"
+        },
+        {
+          "id": "final-exam-precision-a",
+          "x": 245,
+          "y": 422,
+          "w": 78,
+          "h": 20,
+          "kind": "solid"
+        },
+        {
+          "id": "final-exam-precision-b",
+          "x": 425,
+          "y": 383,
+          "w": 72,
+          "h": 20,
+          "kind": "solid"
+        },
+        {
+          "id": "final-exam-well",
+          "x": 645,
+          "y": 510,
+          "w": 160,
+          "h": 285,
+          "kind": "solid"
+        },
+        {
+          "id": "final-exam-left",
+          "x": 610,
+          "y": 320,
+          "w": 35,
+          "h": 190,
+          "kind": "wall"
+        },
+        {
+          "id": "final-exam-right",
+          "x": 805,
+          "y": 220,
+          "w": 35,
+          "h": 290,
+          "kind": "wall"
+        },
+        {
+          "id": "final-exam-wall-exit",
+          "x": 840,
+          "y": 220,
+          "w": 110,
+          "h": 20,
+          "kind": "solid"
+        },
+        {
+          "id": "final-exam-lift",
+          "x": 1000,
+          "y": 322,
+          "w": 90,
+          "h": 20,
+          "kind": "moving",
+          "motion": {
+            "dx": 125,
+            "dy": 25,
+            "period": 3000,
+            "endpointPause": 250
+          }
+        },
+        {
+          "id": "final-exam-finish",
+          "x": 1260,
+          "y": 456,
+          "w": 190,
+          "h": 339,
+          "kind": "solid"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "final-exam-pickup-a",
+          "x": 284,
+          "y": 390,
+          "kind": "clip"
+        },
+        {
+          "id": "final-exam-pickup-b",
+          "x": 460,
+          "y": 350,
+          "kind": "clip"
+        },
+        {
+          "id": "final-exam-pickup-c",
+          "x": 784,
+          "y": 370,
+          "kind": "clip"
+        },
+        {
+          "id": "final-exam-pickup-d",
+          "x": 1070,
+          "y": 285,
+          "kind": "clip"
+        },
+        {
+          "id": "final-exam-pickup-e",
+          "x": 1335,
+          "y": 423,
+          "kind": "clip"
+        },
+        {
+          "id": "final-exam-milk",
+          "x": 905,
+          "y": 185,
+          "kind": "milk"
+        }
+      ],
+      "hazards": [
+        {
+          "id": "final-exam-pit",
+          "x": 155,
+          "y": 565,
+          "w": 1105,
+          "h": 20,
+          "kind": "spike"
+        },
+        {
+          "id": "final-exam-timed-laser",
+          "x": 1185,
+          "y": 360,
+          "w": 12,
+          "h": 100,
+          "kind": "laser",
+          "timing": {
+            "active": 750,
+            "inactive": 2250,
+            "warning": 400,
+            "phase": 0.2
+          }
+        }
+      ],
+      "notes": "Jump across the precision decks, double jump into the shaft, wall jump to the upper exit, then ride the moving platform past the laser to publishing."
+    }
+  ]
+}

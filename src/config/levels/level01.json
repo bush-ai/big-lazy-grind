@@ -1,0 +1,572 @@
+{
+  "id": "upload-line",
+  "version": 1,
+  "name": "The Upload Line",
+  "height": 560,
+  "start": {
+    "x": 84,
+    "y": 456
+  },
+  "finish": {
+    "x": 896,
+    "y": 456
+  },
+  "background": [
+    {
+      "spacing": 300,
+      "parallax": 0.16,
+      "color": "#14243a"
+    },
+    {
+      "spacing": 192,
+      "parallax": 0.38,
+      "color": "#1c3045"
+    },
+    {
+      "spacing": 128,
+      "parallax": 0.65,
+      "color": "#253748"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ingest",
+      "width": 968,
+      "solids": [
+        {
+          "id": "intake",
+          "x": 0,
+          "y": 456,
+          "w": 462,
+          "h": 84,
+          "kind": "solid"
+        },
+        {
+          "id": "step",
+          "x": 212,
+          "y": 409,
+          "w": 104,
+          "h": 17,
+          "kind": "oneway"
+        },
+        {
+          "id": "rim",
+          "x": 375,
+          "y": 384,
+          "w": 81,
+          "h": 20,
+          "kind": "solid"
+        },
+        {
+          "id": "intro-bridge",
+          "x": 509,
+          "y": 424,
+          "w": 146,
+          "h": 24,
+          "kind": "solid"
+        },
+        {
+          "id": "intake-out",
+          "x": 700,
+          "y": 456,
+          "w": 268,
+          "h": 84,
+          "kind": "solid"
+        }
+      ],
+      "hazards": [
+        {
+          "id": "intro-pit",
+          "x": 462,
+          "y": 491,
+          "w": 238,
+          "h": 29,
+          "kind": "spike"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "ingest-clip",
+          "x": 267,
+          "y": 382,
+          "kind": "clip"
+        },
+        {
+          "id": "splice-clip",
+          "x": 581,
+          "y": 395,
+          "kind": "clip"
+        }
+      ],
+      "sign": "INGEST • JUMP / HOLD FOR HEIGHT"
+    },
+    {
+      "id": "cut",
+      "width": 890,
+      "solids": [
+        {
+          "id": "cut-in",
+          "x": 0,
+          "y": 456,
+          "w": 170,
+          "h": 84,
+          "kind": "solid"
+        },
+        {
+          "id": "cut-a",
+          "x": 240,
+          "y": 418,
+          "w": 60,
+          "h": 22,
+          "kind": "solid"
+        },
+        {
+          "id": "cut-b",
+          "x": 376,
+          "y": 383,
+          "w": 56,
+          "h": 22,
+          "kind": "solid"
+        },
+        {
+          "id": "cut-c",
+          "x": 521,
+          "y": 423,
+          "w": 61,
+          "h": 22,
+          "kind": "solid"
+        },
+        {
+          "id": "cut-out",
+          "x": 653,
+          "y": 456,
+          "w": 237,
+          "h": 84,
+          "kind": "solid"
+        },
+        {
+          "id": "cut-high",
+          "x": 386,
+          "y": 291,
+          "w": 122,
+          "h": 17,
+          "kind": "oneway"
+        }
+      ],
+      "hazards": [
+        {
+          "id": "cut-pit",
+          "x": 170,
+          "y": 491,
+          "w": 483,
+          "h": 29,
+          "kind": "spike"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "cut-clip",
+          "x": 405,
+          "y": 355,
+          "kind": "clip"
+        },
+        {
+          "id": "cut-milk",
+          "x": 467,
+          "y": 262,
+          "kind": "milk"
+        }
+      ],
+      "sign": "ROUGH CUT • LAND ON THE CYAN EDGES",
+      "checkpoint": {
+        "x": 63,
+        "y": 456
+      }
+    },
+    {
+      "id": "render",
+      "width": 1010,
+      "solids": [
+        {
+          "id": "render-in",
+          "x": 0,
+          "y": 456,
+          "w": 180,
+          "h": 84,
+          "kind": "solid"
+        },
+        {
+          "id": "encode-bank",
+          "x": 349,
+          "y": 337,
+          "w": 147,
+          "h": 32,
+          "kind": "solid"
+        },
+        {
+          "id": "encode-return",
+          "x": 656,
+          "y": 279,
+          "w": 116,
+          "h": 23,
+          "kind": "solid"
+        },
+        {
+          "id": "render-out",
+          "x": 844,
+          "y": 456,
+          "w": 166,
+          "h": 84,
+          "kind": "solid"
+        },
+        {
+          "id": "deleted-vod",
+          "x": 533,
+          "y": 324,
+          "w": 73,
+          "h": 15,
+          "kind": "vanish"
+        }
+      ],
+      "hazards": [
+        {
+          "id": "render-pit",
+          "x": 180,
+          "y": 491,
+          "w": 664,
+          "h": 29,
+          "kind": "spike"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "render-clip",
+          "x": 415,
+          "y": 308,
+          "kind": "clip"
+        },
+        {
+          "id": "vod-clip",
+          "x": 572,
+          "y": 294,
+          "kind": "clip"
+        },
+        {
+          "id": "encode-clip",
+          "x": 714,
+          "y": 250,
+          "kind": "clip"
+        }
+      ],
+      "sign": "RENDER QUEUE • JUMP AGAIN IN MIDAIR",
+      "checkpoint": {
+        "x": 58,
+        "y": 456
+      }
+    },
+    {
+      "id": "shaft",
+      "width": 945,
+      "solids": [
+        {
+          "id": "shaft-in",
+          "x": 0,
+          "y": 456,
+          "w": 241,
+          "h": 84,
+          "kind": "solid"
+        },
+        {
+          "id": "shaft-well",
+          "x": 241,
+          "y": 456,
+          "w": 124,
+          "h": 84,
+          "kind": "solid"
+        },
+        {
+          "id": "shaft-left",
+          "x": 201,
+          "y": 332,
+          "w": 40,
+          "h": 124,
+          "kind": "wall"
+        },
+        {
+          "id": "shaft-right",
+          "x": 365,
+          "y": 238,
+          "w": 45,
+          "h": 302,
+          "kind": "wall"
+        },
+        {
+          "id": "shaft-lip",
+          "x": 410,
+          "y": 238,
+          "w": 140,
+          "h": 23,
+          "kind": "solid"
+        },
+        {
+          "id": "shaft-catwalk",
+          "x": 610,
+          "y": 333,
+          "w": 114,
+          "h": 22,
+          "kind": "solid"
+        },
+        {
+          "id": "shaft-exit",
+          "x": 759,
+          "y": 456,
+          "w": 186,
+          "h": 84,
+          "kind": "solid"
+        }
+      ],
+      "hazards": [
+        {
+          "id": "shaft-gap",
+          "x": 410,
+          "y": 491,
+          "w": 349,
+          "h": 29,
+          "kind": "spike"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "wall-clip",
+          "x": 331,
+          "y": 273,
+          "kind": "clip"
+        },
+        {
+          "id": "shaft-clip",
+          "x": 666,
+          "y": 303,
+          "kind": "clip"
+        }
+      ],
+      "sign": "AUTOSAVE / WALL SHAFT • HOLD INTO WALL, THEN JUMP",
+      "checkpoint": {
+        "x": 66,
+        "y": 456
+      }
+    },
+    {
+      "id": "transfer",
+      "width": 1000,
+      "solids": [
+        {
+          "id": "transfer-in",
+          "x": 0,
+          "y": 456,
+          "w": 214,
+          "h": 84,
+          "kind": "solid"
+        },
+        {
+          "id": "lift-a",
+          "x": 267,
+          "y": 399,
+          "w": 91,
+          "h": 20,
+          "kind": "moving",
+          "motion": {
+            "dx": 143,
+            "dy": -30,
+            "period": 2700
+          }
+        },
+        {
+          "id": "lift-b",
+          "x": 530,
+          "y": 342,
+          "w": 88,
+          "h": 20,
+          "kind": "moving",
+          "motion": {
+            "dx": 124,
+            "dy": 34,
+            "period": 3100
+          }
+        },
+        {
+          "id": "transfer-out",
+          "x": 790,
+          "y": 380,
+          "w": 101,
+          "h": 22,
+          "kind": "solid"
+        },
+        {
+          "id": "transfer-floor",
+          "x": 874,
+          "y": 456,
+          "w": 126,
+          "h": 84,
+          "kind": "solid"
+        }
+      ],
+      "hazards": [
+        {
+          "id": "transfer-pit",
+          "x": 214,
+          "y": 491,
+          "w": 660,
+          "h": 29,
+          "kind": "spike"
+        },
+        {
+          "id": "strike",
+          "x": 495,
+          "y": 445,
+          "w": 73,
+          "h": 12,
+          "kind": "laser",
+          "motion": {
+            "dx": 0,
+            "dy": -132,
+            "period": 3220
+          }
+        }
+      ],
+      "pickups": [
+        {
+          "id": "transfer-clip",
+          "x": 467,
+          "y": 332,
+          "kind": "clip"
+        },
+        {
+          "id": "lift-clip",
+          "x": 691,
+          "y": 317,
+          "kind": "clip"
+        }
+      ],
+      "sign": "TRANSFER • RIDE THE POWERED PLATFORMS",
+      "checkpoint": {
+        "x": 63,
+        "y": 456
+      }
+    },
+    {
+      "id": "publish",
+      "width": 1000,
+      "solids": [
+        {
+          "id": "publish-in",
+          "x": 0,
+          "y": 456,
+          "w": 165,
+          "h": 84,
+          "kind": "solid"
+        },
+        {
+          "id": "publish-a",
+          "x": 231,
+          "y": 402,
+          "w": 66,
+          "h": 20,
+          "kind": "vanish"
+        },
+        {
+          "id": "publish-b",
+          "x": 370,
+          "y": 349,
+          "w": 60,
+          "h": 20,
+          "kind": "solid"
+        },
+        {
+          "id": "publish-wall",
+          "x": 513,
+          "y": 266,
+          "w": 34,
+          "h": 205,
+          "kind": "wall"
+        },
+        {
+          "id": "publish-cap",
+          "x": 547,
+          "y": 266,
+          "w": 62,
+          "h": 18,
+          "kind": "solid"
+        },
+        {
+          "id": "publish-lift",
+          "x": 645,
+          "y": 325,
+          "w": 81,
+          "h": 20,
+          "kind": "moving",
+          "motion": {
+            "dx": 62,
+            "dy": -32,
+            "period": 2350
+          }
+        },
+        {
+          "id": "publish-out",
+          "x": 793,
+          "y": 456,
+          "w": 207,
+          "h": 84,
+          "kind": "solid"
+        }
+      ],
+      "hazards": [
+        {
+          "id": "publish-pit",
+          "x": 165,
+          "y": 491,
+          "w": 628,
+          "h": 29,
+          "kind": "spike"
+        },
+        {
+          "id": "final-strike",
+          "x": 705,
+          "y": 412,
+          "w": 64,
+          "h": 14,
+          "kind": "laser",
+          "motion": {
+            "dx": 12,
+            "dy": -42,
+            "period": 2050
+          }
+        }
+      ],
+      "pickups": [
+        {
+          "id": "final-clip",
+          "x": 400,
+          "y": 321,
+          "kind": "clip"
+        },
+        {
+          "id": "finish-clip",
+          "x": 814,
+          "y": 421,
+          "kind": "clip"
+        },
+        {
+          "id": "final-milk",
+          "x": 575,
+          "y": 234,
+          "kind": "milk"
+        }
+      ],
+      "sign": "FINAL EXPORT • PUBLISH AT THE END",
+      "checkpoint": {
+        "x": 57,
+        "y": 456
+      }
+    }
+  ]
+}

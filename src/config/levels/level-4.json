@@ -1,0 +1,1490 @@
+{
+  "id": "level-4",
+  "name": "The Never-Ending Grind",
+  "version": 5,
+  "height": 900,
+  "start": {
+    "x": 55,
+    "y": 456
+  },
+  "finish": {
+    "x": 1078,
+    "y": 456
+  },
+  "completion": {
+    "title": "CERTIFIED GRINDER",
+    "subtitle": "Who's lazy now?"
+  },
+  "background": [
+    {
+      "spacing": 340,
+      "parallax": 0.14,
+      "color": "#080d1d"
+    },
+    {
+      "spacing": 210,
+      "parallax": 0.37,
+      "color": "#112540"
+    },
+    {
+      "spacing": 130,
+      "parallax": 0.65,
+      "color": "#242b42"
+    }
+  ],
+  "sections": [
+    {
+      "id": "clocked-in-again",
+      "name": "Clocked In Again",
+      "width": 880,
+      "difficulty": 8,
+      "skills": [
+        "momentum",
+        "double jump",
+        "low clearance"
+      ],
+      "notes": "Leap to a fragile deck, reverse onto the high shelf and commit to the next unstable landing. The carrier's travel phase forces a timed transfer; use the narrower moving deck to set up the next landing.",
+      "sign": "",
+      "spawn": {
+        "x": 55,
+        "y": 456
+      },
+      "solids": [
+        {
+          "x": 0,
+          "y": 456,
+          "w": 140,
+          "h": 20,
+          "kind": "solid",
+          "id": "clocked-in-again-route-1"
+        },
+        {
+          "x": 260,
+          "y": 390,
+          "w": 46,
+          "h": 18,
+          "kind": "vanish",
+          "disappearDelay": 440,
+          "warningDuration": 280,
+          "reappearDelay": 1600,
+          "id": "clocked-in-again-route-2"
+        },
+        {
+          "x": 190,
+          "y": 285,
+          "w": 49,
+          "h": 20,
+          "kind": "solid",
+          "id": "clocked-in-again-route-3"
+        },
+        {
+          "x": 415,
+          "y": 330,
+          "w": 46,
+          "h": 18,
+          "kind": "vanish",
+          "disappearDelay": 420,
+          "warningDuration": 280,
+          "reappearDelay": 1600,
+          "id": "clocked-in-again-route-4"
+        },
+        {
+          "x": 580,
+          "y": 390,
+          "w": 46,
+          "h": 20,
+          "kind": "moving",
+          "id": "clocked-in-again-route-5",
+          "visualVariant": "moving",
+          "motion": {
+            "dx": 90,
+            "dy": 42,
+            "period": 1850,
+            "phase": 0.34,
+            "endpointPause": 70,
+            "curve": "linear"
+          }
+        },
+        {
+          "x": 750,
+          "y": 340,
+          "w": 49,
+          "h": 20,
+          "kind": "solid",
+          "id": "clocked-in-again-route-6"
+        },
+        {
+          "x": 850,
+          "y": 456,
+          "w": 30,
+          "h": 20,
+          "kind": "solid",
+          "id": "clocked-in-again-route-7"
+        }
+      ],
+      "hazards": [
+        {
+          "id": "clocked-in-again-pit",
+          "x": 140,
+          "y": 560,
+          "w": 740,
+          "h": 20,
+          "kind": "spike"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "clocked-in-again-clip-1",
+          "x": 287,
+          "y": 358,
+          "kind": "clip"
+        },
+        {
+          "id": "clocked-in-again-clip-2",
+          "x": 219,
+          "y": 253,
+          "kind": "clip"
+        },
+        {
+          "id": "clocked-in-again-clip-3",
+          "x": 442,
+          "y": 298,
+          "kind": "clip"
+        },
+        {
+          "id": "clocked-in-again-clip-4",
+          "x": 608,
+          "y": 358,
+          "kind": "clip"
+        },
+        {
+          "id": "clocked-in-again-clip-5",
+          "x": 779,
+          "y": 308,
+          "kind": "clip"
+        }
+      ],
+      "decorations": [
+        {
+          "id": "clock-racks",
+          "kind": "racks",
+          "x": 220,
+          "y": 430,
+          "scale": 0.85,
+          "alpha": 0.44
+        },
+        {
+          "id": "clock-monitors",
+          "kind": "monitors",
+          "x": 616,
+          "y": 340,
+          "scale": 0.85,
+          "alpha": 0.44
+        }
+      ]
+    },
+    {
+      "id": "content-reactor",
+      "name": "Content Reactor",
+      "width": 940,
+      "difficulty": 8,
+      "skills": [
+        "precision",
+        "vertical routing",
+        "moving lifts"
+      ],
+      "notes": "Alternate between the reactor walls, then escape via the crumbling upper exit. The carrier's travel phase forces a timed transfer; use the narrower moving deck to set up the next landing.",
+      "sign": "",
+      "spawn": {
+        "x": 55,
+        "y": 456
+      },
+      "checkpoints": [
+        {
+          "id": "level-4-cp-01",
+          "name": "Content Reactor Autosave",
+          "x": 55,
+          "y": 456,
+          "respawn": {
+            "x": 55,
+            "y": 456
+          },
+          "activation": {
+            "x": 29,
+            "y": 35
+          }
+        }
+      ],
+      "solids": [
+        {
+          "x": 0,
+          "y": 456,
+          "w": 140,
+          "h": 20,
+          "kind": "solid",
+          "id": "content-reactor-route-1"
+        },
+        {
+          "x": 215,
+          "y": 445,
+          "w": 50,
+          "h": 20,
+          "kind": "solid",
+          "id": "content-reactor-route-2"
+        },
+        {
+          "x": 335,
+          "y": 205,
+          "w": 28,
+          "h": 290,
+          "kind": "wall",
+          "id": "content-reactor-route-3"
+        },
+        {
+          "x": 495,
+          "y": 145,
+          "w": 28,
+          "h": 350,
+          "kind": "wall",
+          "id": "content-reactor-route-4"
+        },
+        {
+          "x": 523,
+          "y": 145,
+          "w": 50,
+          "h": 18,
+          "kind": "vanish",
+          "disappearDelay": 430,
+          "warningDuration": 280,
+          "reappearDelay": 1600,
+          "id": "content-reactor-route-5"
+        },
+        {
+          "x": 690,
+          "y": 275,
+          "w": 53,
+          "h": 20,
+          "kind": "moving",
+          "id": "content-reactor-route-6",
+          "visualVariant": "moving",
+          "motion": {
+            "dx": 72,
+            "dy": 48,
+            "period": 1900,
+            "phase": 0.58,
+            "endpointPause": 70,
+            "curve": "linear"
+          }
+        },
+        {
+          "x": 910,
+          "y": 456,
+          "w": 30,
+          "h": 20,
+          "kind": "solid",
+          "id": "content-reactor-route-7"
+        }
+      ],
+      "hazards": [
+        {
+          "id": "content-reactor-pit",
+          "x": 140,
+          "y": 560,
+          "w": 800,
+          "h": 20,
+          "kind": "spike"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "content-reactor-clip-1",
+          "x": 245,
+          "y": 413,
+          "kind": "clip"
+        },
+        {
+          "id": "content-reactor-clip-2",
+          "x": 553,
+          "y": 113,
+          "kind": "clip"
+        },
+        {
+          "id": "content-reactor-clip-3",
+          "x": 722,
+          "y": 243,
+          "kind": "clip"
+        }
+      ],
+      "decorations": [
+        {
+          "id": "reactor-core",
+          "kind": "reactor",
+          "x": 235,
+          "y": 430,
+          "scale": 0.85,
+          "alpha": 0.44
+        },
+        {
+          "id": "reactor-racks",
+          "kind": "racks",
+          "x": 658,
+          "y": 430,
+          "scale": 0.85,
+          "alpha": 0.44
+        }
+      ]
+    },
+    {
+      "id": "endless-queue",
+      "name": "The Endless Queue",
+      "width": 900,
+      "difficulty": 8,
+      "skills": [
+        "moving platform chains",
+        "vanishing decks",
+        "rhythm"
+      ],
+      "notes": "Cross a rapidly collapsing chain with alternating elevations. The carrier's travel phase forces a timed transfer; use the narrower moving deck to set up the next landing.",
+      "sign": "",
+      "spawn": {
+        "x": 55,
+        "y": 456
+      },
+      "checkpoints": [
+        {
+          "id": "level-4-cp-02",
+          "name": "The Endless Queue Autosave",
+          "x": 55,
+          "y": 456,
+          "respawn": {
+            "x": 55,
+            "y": 456
+          },
+          "activation": {
+            "x": 29,
+            "y": 35
+          }
+        }
+      ],
+      "solids": [
+        {
+          "x": 0,
+          "y": 456,
+          "w": 140,
+          "h": 20,
+          "kind": "solid",
+          "id": "endless-queue-route-1"
+        },
+        {
+          "x": 255,
+          "y": 392,
+          "w": 45,
+          "h": 18,
+          "kind": "vanish",
+          "disappearDelay": 420,
+          "warningDuration": 280,
+          "reappearDelay": 1600,
+          "id": "endless-queue-route-2"
+        },
+        {
+          "x": 415,
+          "y": 322,
+          "w": 44,
+          "h": 18,
+          "kind": "vanish",
+          "disappearDelay": 400,
+          "warningDuration": 280,
+          "reappearDelay": 1600,
+          "id": "endless-queue-route-3"
+        },
+        {
+          "x": 580,
+          "y": 375,
+          "w": 44,
+          "h": 18,
+          "kind": "moving",
+          "id": "endless-queue-route-4",
+          "visualVariant": "moving",
+          "motion": {
+            "dx": 68,
+            "dy": 38,
+            "period": 1850,
+            "phase": 0.19,
+            "endpointPause": 70,
+            "curve": "linear"
+          }
+        },
+        {
+          "x": 750,
+          "y": 300,
+          "w": 44,
+          "h": 18,
+          "kind": "vanish",
+          "disappearDelay": 400,
+          "warningDuration": 280,
+          "reappearDelay": 1600,
+          "id": "endless-queue-route-5"
+        },
+        {
+          "x": 870,
+          "y": 456,
+          "w": 30,
+          "h": 20,
+          "kind": "solid",
+          "id": "endless-queue-route-6"
+        }
+      ],
+      "hazards": [
+        {
+          "id": "endless-queue-pit",
+          "x": 140,
+          "y": 560,
+          "w": 760,
+          "h": 20,
+          "kind": "spike"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "endless-queue-clip-1",
+          "x": 282,
+          "y": 360,
+          "kind": "clip"
+        },
+        {
+          "id": "endless-queue-clip-2",
+          "x": 440,
+          "y": 290,
+          "kind": "clip"
+        },
+        {
+          "id": "endless-queue-clip-3",
+          "x": 606,
+          "y": 343,
+          "kind": "clip"
+        },
+        {
+          "id": "endless-queue-clip-4",
+          "x": 775,
+          "y": 268,
+          "kind": "clip"
+        }
+      ],
+      "decorations": [
+        {
+          "id": "queue-cables",
+          "kind": "cables",
+          "x": 225,
+          "y": 430,
+          "scale": 0.85,
+          "alpha": 0.44
+        },
+        {
+          "id": "queue-reactor",
+          "kind": "reactor",
+          "x": 630,
+          "y": 430,
+          "scale": 0.85,
+          "alpha": 0.44
+        }
+      ]
+    },
+    {
+      "id": "no-days-off",
+      "name": "No Days Off",
+      "width": 920,
+      "difficulty": 9,
+      "skills": [
+        "wall-jump chain",
+        "wall-slide descent"
+      ],
+      "notes": "Transfer between independently moving carriers before the unstable exit. The carrier's travel phase forces a timed transfer; use the narrower moving deck to set up the next landing.",
+      "sign": "",
+      "spawn": {
+        "x": 55,
+        "y": 456
+      },
+      "checkpoints": [
+        {
+          "id": "level-4-cp-03",
+          "name": "No Days Off Autosave",
+          "x": 55,
+          "y": 456,
+          "respawn": {
+            "x": 55,
+            "y": 456
+          },
+          "activation": {
+            "x": 29,
+            "y": 35
+          }
+        }
+      ],
+      "solids": [
+        {
+          "x": 0,
+          "y": 456,
+          "w": 140,
+          "h": 20,
+          "kind": "solid",
+          "id": "no-days-off-route-1"
+        },
+        {
+          "x": 225,
+          "y": 405,
+          "w": 49,
+          "h": 20,
+          "kind": "moving",
+          "motion": {
+            "dx": 148,
+            "dy": -65,
+            "period": 1900,
+            "phase": 0.25,
+            "endpointPause": 70,
+            "curve": "linear"
+          },
+          "id": "no-days-off-route-2",
+          "visualVariant": "moving"
+        },
+        {
+          "x": 475,
+          "y": 350,
+          "w": 49,
+          "h": 20,
+          "kind": "moving",
+          "motion": {
+            "dx": 160,
+            "dy": 65,
+            "period": 1950,
+            "phase": 0.68,
+            "endpointPause": 70,
+            "curve": "linear"
+          },
+          "id": "no-days-off-route-3",
+          "visualVariant": "moving"
+        },
+        {
+          "x": 730,
+          "y": 395,
+          "w": 46,
+          "h": 18,
+          "kind": "vanish",
+          "disappearDelay": 420,
+          "warningDuration": 280,
+          "reappearDelay": 1600,
+          "id": "no-days-off-route-4"
+        },
+        {
+          "x": 890,
+          "y": 456,
+          "w": 30,
+          "h": 20,
+          "kind": "solid",
+          "id": "no-days-off-route-5"
+        }
+      ],
+      "hazards": [
+        {
+          "id": "no-days-off-pit",
+          "x": 140,
+          "y": 560,
+          "w": 780,
+          "h": 20,
+          "kind": "spike"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "no-days-off-clip-1",
+          "x": 255,
+          "y": 373,
+          "kind": "clip"
+        },
+        {
+          "id": "no-days-off-clip-2",
+          "x": 505,
+          "y": 318,
+          "kind": "clip"
+        },
+        {
+          "id": "no-days-off-clip-3",
+          "x": 757,
+          "y": 363,
+          "kind": "clip"
+        },
+        {
+          "id": "no-days-off-milk",
+          "x": 255,
+          "y": 345,
+          "kind": "milk"
+        }
+      ],
+      "decorations": [
+        {
+          "id": "off-rack-a",
+          "kind": "racks",
+          "x": 230,
+          "y": 430,
+          "scale": 0.85,
+          "alpha": 0.44
+        },
+        {
+          "id": "off-cables-a",
+          "kind": "cables",
+          "x": 644,
+          "y": 190,
+          "scale": 0.85,
+          "alpha": 0.44
+        }
+      ]
+    },
+    {
+      "id": "algorithm-overload",
+      "name": "Algorithm Overload",
+      "width": 900,
+      "difficulty": 9,
+      "skills": [
+        "timed hazards",
+        "double jump",
+        "disappearing platforms"
+      ],
+      "notes": "Use a short hop under the ceiling, then cross the laser toward the fragile landing. The carrier's travel phase forces a timed transfer; use the narrower moving deck to set up the next landing.",
+      "sign": "",
+      "spawn": {
+        "x": 55,
+        "y": 456
+      },
+      "checkpoints": [
+        {
+          "id": "level-4-cp-04",
+          "name": "Algorithm Overload Autosave",
+          "x": 55,
+          "y": 456,
+          "respawn": {
+            "x": 55,
+            "y": 456
+          },
+          "activation": {
+            "x": 29,
+            "y": 35
+          }
+        }
+      ],
+      "solids": [
+        {
+          "x": 0,
+          "y": 456,
+          "w": 140,
+          "h": 20,
+          "kind": "solid",
+          "id": "algorithm-overload-route-1"
+        },
+        {
+          "x": 200,
+          "y": 430,
+          "w": 71,
+          "h": 20,
+          "kind": "solid",
+          "id": "algorithm-overload-route-2"
+        },
+        {
+          "x": 175,
+          "y": 350,
+          "w": 92,
+          "h": 20,
+          "kind": "solid",
+          "id": "algorithm-overload-route-3"
+        },
+        {
+          "x": 345,
+          "y": 456,
+          "w": 49,
+          "h": 20,
+          "kind": "solid",
+          "id": "algorithm-overload-route-4"
+        },
+        {
+          "x": 520,
+          "y": 395,
+          "w": 46,
+          "h": 18,
+          "kind": "vanish",
+          "disappearDelay": 420,
+          "warningDuration": 280,
+          "reappearDelay": 1600,
+          "id": "algorithm-overload-route-5"
+        },
+        {
+          "x": 680,
+          "y": 330,
+          "w": 45,
+          "h": 20,
+          "kind": "moving",
+          "id": "algorithm-overload-route-6",
+          "visualVariant": "moving",
+          "motion": {
+            "dx": 76,
+            "dy": 48,
+            "period": 1800,
+            "phase": 0.42,
+            "endpointPause": 60,
+            "curve": "linear"
+          }
+        },
+        {
+          "x": 870,
+          "y": 456,
+          "w": 30,
+          "h": 20,
+          "kind": "solid",
+          "id": "algorithm-overload-route-7"
+        }
+      ],
+      "hazards": [
+        {
+          "id": "algorithm-overload-pit",
+          "x": 140,
+          "y": 560,
+          "w": 760,
+          "h": 20,
+          "kind": "spike"
+        },
+        {
+          "id": "algorithm-overload-laser",
+          "x": 485,
+          "y": 310,
+          "w": 12,
+          "h": 120,
+          "kind": "laser",
+          "timing": {
+            "active": 800,
+            "inactive": 2000,
+            "warning": 350,
+            "phase": 0.35
+          }
+        }
+      ],
+      "pickups": [
+        {
+          "id": "algorithm-overload-clip-1",
+          "x": 242,
+          "y": 398,
+          "kind": "clip"
+        },
+        {
+          "id": "algorithm-overload-clip-2",
+          "x": 230,
+          "y": 318,
+          "kind": "clip"
+        },
+        {
+          "id": "algorithm-overload-clip-3",
+          "x": 374,
+          "y": 424,
+          "kind": "clip"
+        },
+        {
+          "id": "algorithm-overload-clip-4",
+          "x": 547,
+          "y": 363,
+          "kind": "clip"
+        },
+        {
+          "id": "algorithm-overload-clip-5",
+          "x": 707,
+          "y": 298,
+          "kind": "clip"
+        }
+      ],
+      "decorations": [
+        {
+          "id": "algo-reactor",
+          "kind": "reactor",
+          "x": 225,
+          "y": 430,
+          "scale": 0.85,
+          "alpha": 0.44
+        },
+        {
+          "id": "algo-racks",
+          "kind": "racks",
+          "x": 630,
+          "y": 430,
+          "scale": 0.85,
+          "alpha": 0.44
+        }
+      ]
+    },
+    {
+      "id": "graveyard-shift",
+      "name": "The Graveyard Shift",
+      "width": 950,
+      "difficulty": 9,
+      "skills": [
+        "controlled descent",
+        "drop through",
+        "precision"
+      ],
+      "notes": "Climb the wall, drop through staggered grates and aim for the collapsing catch.",
+      "sign": "",
+      "spawn": {
+        "x": 55,
+        "y": 456
+      },
+      "checkpoints": [
+        {
+          "id": "level-4-cp-05",
+          "name": "The Graveyard Shift Autosave",
+          "x": 55,
+          "y": 456,
+          "respawn": {
+            "x": 55,
+            "y": 456
+          },
+          "activation": {
+            "x": 29,
+            "y": 35
+          }
+        }
+      ],
+      "solids": [
+        {
+          "x": 0,
+          "y": 456,
+          "w": 140,
+          "h": 20,
+          "kind": "solid",
+          "id": "graveyard-shift-route-1"
+        },
+        {
+          "x": 220,
+          "y": 445,
+          "w": 55,
+          "h": 20,
+          "kind": "solid",
+          "id": "graveyard-shift-route-2"
+        },
+        {
+          "x": 350,
+          "y": 215,
+          "w": 28,
+          "h": 280,
+          "kind": "wall",
+          "id": "graveyard-shift-route-3"
+        },
+        {
+          "x": 378,
+          "y": 216,
+          "w": 55,
+          "h": 20,
+          "kind": "solid",
+          "id": "graveyard-shift-route-4"
+        },
+        {
+          "x": 525,
+          "y": 265,
+          "w": 55,
+          "h": 16,
+          "kind": "oneway",
+          "id": "graveyard-shift-route-5"
+        },
+        {
+          "x": 560,
+          "y": 365,
+          "w": 50,
+          "h": 16,
+          "kind": "oneway",
+          "id": "graveyard-shift-route-6"
+        },
+        {
+          "x": 730,
+          "y": 410,
+          "w": 45,
+          "h": 18,
+          "kind": "vanish",
+          "disappearDelay": 430,
+          "warningDuration": 280,
+          "reappearDelay": 1600,
+          "id": "graveyard-shift-route-7"
+        },
+        {
+          "x": 920,
+          "y": 456,
+          "w": 30,
+          "h": 20,
+          "kind": "solid",
+          "id": "graveyard-shift-route-8"
+        }
+      ],
+      "hazards": [
+        {
+          "id": "graveyard-shift-pit",
+          "x": 140,
+          "y": 560,
+          "w": 810,
+          "h": 20,
+          "kind": "spike"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "graveyard-shift-clip-1",
+          "x": 252,
+          "y": 413,
+          "kind": "clip"
+        },
+        {
+          "id": "graveyard-shift-clip-2",
+          "x": 410,
+          "y": 184,
+          "kind": "clip"
+        },
+        {
+          "id": "graveyard-shift-clip-3",
+          "x": 557,
+          "y": 233,
+          "kind": "clip"
+        },
+        {
+          "id": "graveyard-shift-clip-4",
+          "x": 590,
+          "y": 333,
+          "kind": "clip"
+        },
+        {
+          "id": "graveyard-shift-clip-5",
+          "x": 757,
+          "y": 378,
+          "kind": "clip"
+        },
+        {
+          "id": "graveyard-shift-milk",
+          "x": 557,
+          "y": 205,
+          "kind": "milk"
+        }
+      ],
+      "decorations": [
+        {
+          "id": "grave-racks",
+          "kind": "racks",
+          "x": 237,
+          "y": 430,
+          "scale": 0.85,
+          "alpha": 0.44
+        },
+        {
+          "id": "grave-cables",
+          "kind": "cables",
+          "x": 665,
+          "y": 270,
+          "scale": 0.85,
+          "alpha": 0.44
+        }
+      ]
+    },
+    {
+      "id": "maximum-output",
+      "name": "Maximum Output",
+      "width": 950,
+      "difficulty": 9,
+      "skills": [
+        "combined sequences",
+        "moving transfer",
+        "wall jumps"
+      ],
+      "notes": "Kick out of the shaft onto a collapsing deck, ride the carrier and transfer again. The carrier's travel phase forces a timed transfer; use the narrower moving deck to set up the next landing.",
+      "sign": "",
+      "spawn": {
+        "x": 55,
+        "y": 456
+      },
+      "checkpoints": [
+        {
+          "id": "level-4-cp-06",
+          "name": "Maximum Output Autosave",
+          "x": 55,
+          "y": 456,
+          "respawn": {
+            "x": 55,
+            "y": 456
+          },
+          "activation": {
+            "x": 29,
+            "y": 35
+          }
+        }
+      ],
+      "solids": [
+        {
+          "x": 0,
+          "y": 456,
+          "w": 140,
+          "h": 20,
+          "kind": "solid",
+          "id": "maximum-output-route-1"
+        },
+        {
+          "x": 220,
+          "y": 445,
+          "w": 50,
+          "h": 20,
+          "kind": "solid",
+          "id": "maximum-output-route-2"
+        },
+        {
+          "x": 350,
+          "y": 210,
+          "w": 28,
+          "h": 285,
+          "kind": "wall",
+          "id": "maximum-output-route-3"
+        },
+        {
+          "x": 378,
+          "y": 211,
+          "w": 49,
+          "h": 18,
+          "kind": "vanish",
+          "disappearDelay": 420,
+          "warningDuration": 280,
+          "reappearDelay": 1600,
+          "id": "maximum-output-route-4"
+        },
+        {
+          "x": 540,
+          "y": 270,
+          "w": 48,
+          "h": 20,
+          "kind": "moving",
+          "motion": {
+            "dx": 142,
+            "dy": 64,
+            "period": 1900,
+            "phase": 0.31,
+            "endpointPause": 60,
+            "curve": "linear"
+          },
+          "id": "maximum-output-route-5",
+          "visualVariant": "moving"
+        },
+        {
+          "x": 795,
+          "y": 375,
+          "w": 46,
+          "h": 18,
+          "kind": "vanish",
+          "disappearDelay": 420,
+          "warningDuration": 280,
+          "reappearDelay": 1600,
+          "id": "maximum-output-route-6"
+        },
+        {
+          "x": 920,
+          "y": 456,
+          "w": 30,
+          "h": 20,
+          "kind": "solid",
+          "id": "maximum-output-route-7"
+        }
+      ],
+      "hazards": [
+        {
+          "id": "maximum-output-pit",
+          "x": 140,
+          "y": 560,
+          "w": 810,
+          "h": 20,
+          "kind": "spike"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "maximum-output-clip-1",
+          "x": 250,
+          "y": 413,
+          "kind": "clip"
+        },
+        {
+          "id": "maximum-output-clip-2",
+          "x": 407,
+          "y": 179,
+          "kind": "clip"
+        },
+        {
+          "id": "maximum-output-clip-3",
+          "x": 569,
+          "y": 238,
+          "kind": "clip"
+        },
+        {
+          "id": "maximum-output-clip-4",
+          "x": 822,
+          "y": 343,
+          "kind": "clip"
+        }
+      ],
+      "decorations": [
+        {
+          "id": "output-rack-a",
+          "kind": "racks",
+          "x": 237,
+          "y": 430,
+          "scale": 0.85,
+          "alpha": 0.44
+        },
+        {
+          "id": "output-reactor",
+          "kind": "reactor",
+          "x": 665,
+          "y": 430,
+          "scale": 0.85,
+          "alpha": 0.44
+        }
+      ]
+    },
+    {
+      "id": "one-more-clip",
+      "name": "One More Clip",
+      "width": 1000,
+      "difficulty": 9,
+      "skills": [
+        "precision chain",
+        "double-jump management",
+        "laser timing"
+      ],
+      "notes": "Link small elevated platforms and clear the timed laser before descending. The carrier's travel phase forces a timed transfer; use the narrower moving deck to set up the next landing.",
+      "sign": "",
+      "spawn": {
+        "x": 55,
+        "y": 456
+      },
+      "checkpoints": [
+        {
+          "id": "level-4-cp-07",
+          "name": "One More Clip Autosave",
+          "x": 55,
+          "y": 456,
+          "respawn": {
+            "x": 55,
+            "y": 456
+          },
+          "activation": {
+            "x": 29,
+            "y": 35
+          }
+        }
+      ],
+      "solids": [
+        {
+          "x": 0,
+          "y": 456,
+          "w": 140,
+          "h": 20,
+          "kind": "solid",
+          "id": "one-more-clip-route-1"
+        },
+        {
+          "x": 260,
+          "y": 385,
+          "w": 44,
+          "h": 18,
+          "kind": "vanish",
+          "disappearDelay": 400,
+          "warningDuration": 280,
+          "reappearDelay": 1600,
+          "id": "one-more-clip-route-2"
+        },
+        {
+          "x": 430,
+          "y": 315,
+          "w": 44,
+          "h": 20,
+          "kind": "solid",
+          "id": "one-more-clip-route-3"
+        },
+        {
+          "x": 600,
+          "y": 250,
+          "w": 44,
+          "h": 18,
+          "kind": "vanish",
+          "disappearDelay": 400,
+          "warningDuration": 280,
+          "reappearDelay": 1600,
+          "id": "one-more-clip-route-4"
+        },
+        {
+          "x": 770,
+          "y": 315,
+          "w": 44,
+          "h": 20,
+          "kind": "moving",
+          "id": "one-more-clip-route-5",
+          "visualVariant": "moving",
+          "motion": {
+            "dx": 78,
+            "dy": -45,
+            "period": 1850,
+            "phase": 0.52,
+            "endpointPause": 60,
+            "curve": "linear"
+          }
+        },
+        {
+          "x": 970,
+          "y": 456,
+          "w": 30,
+          "h": 20,
+          "kind": "solid",
+          "id": "one-more-clip-route-6"
+        }
+      ],
+      "hazards": [
+        {
+          "id": "one-more-clip-pit",
+          "x": 140,
+          "y": 560,
+          "w": 860,
+          "h": 20,
+          "kind": "spike"
+        },
+        {
+          "id": "one-more-clip-laser",
+          "x": 625,
+          "y": 310,
+          "w": 12,
+          "h": 120,
+          "kind": "laser",
+          "timing": {
+            "active": 800,
+            "inactive": 2000,
+            "warning": 350,
+            "phase": 0.35
+          }
+        }
+      ],
+      "pickups": [
+        {
+          "id": "one-more-clip-clip-1",
+          "x": 286,
+          "y": 353,
+          "kind": "clip"
+        },
+        {
+          "id": "one-more-clip-clip-2",
+          "x": 456,
+          "y": 283,
+          "kind": "clip"
+        },
+        {
+          "id": "one-more-clip-clip-3",
+          "x": 626,
+          "y": 218,
+          "kind": "clip"
+        },
+        {
+          "id": "one-more-clip-clip-4",
+          "x": 796,
+          "y": 283,
+          "kind": "clip"
+        }
+      ],
+      "decorations": [
+        {
+          "id": "clip-monitors",
+          "kind": "monitors",
+          "x": 250,
+          "y": 430,
+          "scale": 0.85,
+          "alpha": 0.44
+        },
+        {
+          "id": "clip-cables",
+          "kind": "cables",
+          "x": 700,
+          "y": 240,
+          "scale": 0.85,
+          "alpha": 0.44
+        }
+      ]
+    },
+    {
+      "id": "final-upload",
+      "name": "The Final Upload",
+      "width": 1100,
+      "difficulty": 10,
+      "skills": [
+        "mastery",
+        "climb and descend",
+        "timed movement"
+      ],
+      "notes": "Cross collapsing decks, climb the wall, ride the carriage and hit the final fragile catch. The carrier's travel phase forces a timed transfer; use the narrower moving deck to set up the next landing.",
+      "sign": "",
+      "spawn": {
+        "x": 55,
+        "y": 456
+      },
+      "checkpoints": [
+        {
+          "id": "level-4-cp-08",
+          "name": "The Final Upload Autosave",
+          "x": 55,
+          "y": 456,
+          "respawn": {
+            "x": 55,
+            "y": 456
+          },
+          "activation": {
+            "x": 29,
+            "y": 35
+          }
+        }
+      ],
+      "solids": [
+        {
+          "x": 0,
+          "y": 456,
+          "w": 140,
+          "h": 20,
+          "kind": "solid",
+          "id": "final-upload-route-1"
+        },
+        {
+          "x": 260,
+          "y": 405,
+          "w": 44,
+          "h": 18,
+          "kind": "vanish",
+          "disappearDelay": 400,
+          "warningDuration": 280,
+          "reappearDelay": 1600,
+          "id": "final-upload-route-2"
+        },
+        {
+          "x": 420,
+          "y": 355,
+          "w": 44,
+          "h": 18,
+          "kind": "vanish",
+          "disappearDelay": 400,
+          "warningDuration": 280,
+          "reappearDelay": 1600,
+          "id": "final-upload-route-3"
+        },
+        {
+          "x": 575,
+          "y": 200,
+          "w": 28,
+          "h": 270,
+          "kind": "wall",
+          "id": "final-upload-route-4"
+        },
+        {
+          "x": 603,
+          "y": 201,
+          "w": 49,
+          "h": 20,
+          "kind": "solid",
+          "id": "final-upload-route-5"
+        },
+        {
+          "x": 760,
+          "y": 270,
+          "w": 48,
+          "h": 20,
+          "kind": "moving",
+          "motion": {
+            "dx": 158,
+            "dy": 68,
+            "period": 1900,
+            "phase": 0.24,
+            "endpointPause": 60,
+            "curve": "linear"
+          },
+          "id": "final-upload-route-6",
+          "visualVariant": "moving"
+        },
+        {
+          "x": 970,
+          "y": 390,
+          "w": 44,
+          "h": 18,
+          "kind": "vanish",
+          "disappearDelay": 420,
+          "warningDuration": 280,
+          "reappearDelay": 1600,
+          "id": "final-upload-route-7"
+        },
+        {
+          "x": 1070,
+          "y": 456,
+          "w": 30,
+          "h": 20,
+          "kind": "solid",
+          "id": "final-upload-route-8"
+        }
+      ],
+      "hazards": [
+        {
+          "id": "final-upload-pit",
+          "x": 140,
+          "y": 560,
+          "w": 960,
+          "h": 20,
+          "kind": "spike"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "final-upload-clip-1",
+          "x": 286,
+          "y": 373,
+          "kind": "clip"
+        },
+        {
+          "id": "final-upload-clip-2",
+          "x": 446,
+          "y": 323,
+          "kind": "clip"
+        },
+        {
+          "id": "final-upload-clip-3",
+          "x": 632,
+          "y": 169,
+          "kind": "clip"
+        },
+        {
+          "id": "final-upload-clip-4",
+          "x": 789,
+          "y": 238,
+          "kind": "clip"
+        },
+        {
+          "id": "final-upload-clip-5",
+          "x": 996,
+          "y": 358,
+          "kind": "clip"
+        }
+      ],
+      "decorations": [
+        {
+          "id": "upload-reactor-a",
+          "kind": "reactor",
+          "x": 275,
+          "y": 430,
+          "scale": 0.85,
+          "alpha": 0.44
+        },
+        {
+          "id": "upload-cables",
+          "kind": "cables",
+          "x": 770,
+          "y": 155,
+          "scale": 0.85,
+          "alpha": 0.44
+        }
+      ]
+    }
+  ]
+}

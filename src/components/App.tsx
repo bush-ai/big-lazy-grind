@@ -50,8 +50,11 @@ function MusicControls() {
   </div>
 }
 
-function Branding() {
-  return <div className="branding"><img src={assetBase + 'branding/logo.jpg'} alt="BushAI" /></div>
+function Branding({ onClick }: { onClick?: () => void }) {
+  const content = <><img src={assetBase + 'branding/logo.jpg'} alt="" /><span>BushAI</span></>
+  return onClick
+    ? <button className="branding branding-home" aria-label="Return to Level Select" title="Return to Level Select" onClick={onClick}>{content}</button>
+    : <div className="branding">{content}</div>
 }
 
 const developerOverride = import.meta.env.DEV && new URLSearchParams(location.search).get('dev') === '1'
@@ -289,7 +292,8 @@ function CourseApp({ course, entry, onComplete, onMenu, onNext, hasNext, campaig
   </div>
 
   return <main className={'shell screen-' + screen}>
-    <header className="mast"><Branding />{screen === 'game' && <button className="quiet home-button" aria-label="Return to Level Select" title="Return to Level Select" onClick={onMenu}>HOME</button>}<span className="course-label">{course.name}</span>{screen === 'game' && <button className="quiet pause-button" aria-label="Pause game" disabled={publishing} onClick={() => setPaused(true)}>Pause</button>}</header>
+    <header className="mast"><Branding onClick={screen === 'game' ? onMenu : undefined} /><span className="course-label">{course.name}</span>{screen === 'game' && <button className="quiet pause-button" aria-label="Pause game" disabled={publishing} onClick={() => setPaused(true)}>Pause</button>}</header>
+    {screen === 'game' && <div className="game-nav"><button className="quiet game-home-button" onClick={onMenu}>HOME</button></div>}
     {screen === 'menu' && <>
       <section className="hero-panel">
         <FactoryArt />
